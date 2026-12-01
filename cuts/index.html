@@ -1,0 +1,351 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>同一段話 25 種剪法｜Sam在嗎</title>
+<meta name="description" content="同一段口播，照剪接招式庫包成 25 種風格。點一張換風格，看你的片也可以長這樣。">
+<meta property="og:title" content="同一段話 25 種剪法">
+<meta property="og:description" content="同一段口播，照剪接招式庫包成 25 種風格。">
+<meta property="og:image" content="https://sam85510.github.io/demo/cuts/variety.jpg">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+</head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+/* 固定全黑、置中、一句大標、一支片當主角；品牌只用對話框 LOGO、頭像、頻道黃 */
+:root{--bg:#000000;--fg:#f5f5f7;--sub:#a1a1a6;--faint:#6e6e73;--line:rgba(255,255,255,.14);--chip:rgba(255,255,255,.12);--mark:#FFD60A;--on-mark:#111111;--stage:#0b0b0c;--on-stage:#ffffff;--veil:rgba(0,0,0,.78);color-scheme:dark;
+--font:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);line-height:1.6;-webkit-font-smoothing:antialiased;transition:background-color .25s}
+button{font:inherit;color:inherit;appearance:none;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.page{animation:pagein .35s ease-out}
+@keyframes pagein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ── 播放器本體（兩款共用，沒有系統播放條） ── */
+.stage{position:relative;aspect-ratio:9/16;background:var(--stage);overflow:hidden;border-radius:inherit;width:100%}
+.stage video{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+.stage video.swap{opacity:.3}
+.tap{position:absolute;inset:0;width:100%;height:100%}
+.tap::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23fff'/%3E%3C/svg%3E") center/34px no-repeat;opacity:0;transform:scale(.9);transition:opacity .2s,transform .2s;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.stage.paused .tap::after{opacity:1;transform:none}
+.snd{position:absolute;left:12px;bottom:16px;display:flex;align-items:center;gap:6px;min-height:36px;padding:0 12px 0 10px;border-radius:999px;background:rgba(0,0,0,.5);color:#fff;font-size:14px;font-weight:700;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background-color .2s,padding .2s}
+.snd svg{width:20px;height:20px;flex:none}
+.snd .on{display:none}
+.snd.live{background:var(--mark);color:var(--on-mark)}
+.stage:not(.muted) .snd{padding:0 8px}
+.stage:not(.muted) .snd span{display:none}
+.stage:not(.muted) .snd .off{display:none}
+.stage:not(.muted) .snd .on{display:block}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.22)}
+.bar i{display:block;height:100%;width:0;background:#fff}
+.end{position:absolute;inset:0;display:grid;align-content:center;gap:10px;padding:22px;background:var(--veil);color:var(--on-stage);text-align:center;animation:fade .3s ease-out;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.end p{margin:0}
+.end-k{font-size:14px;color:#c7c7cc}
+.end-t{font-size:20px;font-weight:900;line-height:1.4;text-wrap:balance;padding-bottom:8px}
+.end-t b{color:var(--mark)}
+.end button{min-height:46px;border-radius:999px;font-size:15px;font-weight:700;color:#fff}
+.end .end-go{background:var(--mark);color:var(--on-mark);font-weight:900}
+.end .end-alt{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ── 9：黑底大字 ── */
+.p9{text-align:center}
+.top{display:flex;justify-content:center;padding-block:18px 0}
+.logo{display:block;height:44px;width:auto}
+.p9 .hd{padding-block:26px 28px;display:grid;gap:12px;justify-items:center}
+.eyebrow{margin:0;font-size:15px;font-weight:700;color:var(--mark);letter-spacing:.06em}
+.p9 h1{margin:0;font-size:clamp(44px,13vw,84px);font-weight:900;line-height:1.08;letter-spacing:-.02em}
+.p9 .lede{margin:0;font-size:18px;color:var(--sub);max-width:19em;text-wrap:balance}
+.p9 .lede b{color:var(--fg);font-weight:700}
+.mode{display:inline-grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 auto 18px;border-radius:999px;background:var(--chip)}
+.mode button{min-height:40px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:700;color:var(--sub);transition:background-color .2s,color .2s}
+.mode button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.slot9{width:min(76vw,calc(64vh * 9 / 16),360px);margin:0 auto;border-radius:30px;box-shadow:0 0 0 1px var(--line),0 40px 120px -20px rgba(255,214,10,.18)}
+.cap9{padding-top:18px;display:grid;gap:4px;justify-items:center;min-height:118px}
+.cap9 h2{margin:0;font-size:22px;font-weight:900}
+.cap9 p{margin:0;font-size:15px;color:var(--sub);max-width:22em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.swapin{animation:fade .25s ease-out}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:6px 20px 14px;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.strip::-webkit-scrollbar{display:none}
+.strip button{flex:none;width:58px;position:relative;border-radius:12px;opacity:.5;transition:opacity .2s,transform .2s;scroll-snap-align:center}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:12px}
+.strip button[aria-pressed="true"]{opacity:1;transform:scale(1.08);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--fg)}
+.strip .tag{position:absolute;inset:auto 0 6px;font-size:12px;font-weight:700;color:#fff;text-shadow:0 1px 4px #000}
+.strip .gap{flex:none;width:1px;background:var(--line);margin:8px 4px}
+.hint9{margin:0 auto;font-size:14px;color:var(--faint)}
+.say{padding-block:76px 0;display:grid;gap:16px;justify-items:center}
+.say .big{margin:0;color:var(--fg);font-size:clamp(34px,9.6vw,64px);font-weight:900;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+.say .big em{font-style:normal;color:var(--mark)}
+.say p{margin:0;font-size:18px;color:var(--sub);max-width:21em;text-wrap:pretty}
+.say p b{color:var(--fg)}
+.lines{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0;width:min(100%,24em);font-size:18px;font-weight:700}
+.lines li{padding:14px 0;border-top:1px solid var(--line)}
+.lines li:last-child{border-bottom:1px solid var(--line)}
+.buy{padding-bottom:70px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:999px;background:var(--mark);color:var(--on-mark);font-size:18px;font-weight:900;text-decoration:none}
+.pill.hit{animation:hit .9s ease-out 2}
+@keyframes hit{0%{box-shadow:0 0 0 0 rgba(255,214,10,.8)}100%{box-shadow:0 0 0 20px rgba(255,214,10,0)}}
+.say .ask{display:inline-block;margin:4px 0;padding:12px 20px;border-radius:18px 18px 18px 4px;background:var(--mark);color:var(--on-mark);font-size:18px;font-weight:900}
+.say .arrow{font-size:22px;color:var(--faint);line-height:1}
+.terms{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);text-align:left;max-width:34em;margin-inline:auto}
+.terms .terms-h{font-size:13px!important;font-weight:700;color:var(--faint)!important;margin:0 0 6px}
+.terms ol{margin:0;padding-left:1.3em;display:grid;gap:4px}
+.terms li{font-size:12.5px;line-height:1.6;color:var(--faint)}
+.say .peekp{font-size:15px}
+.peek{color:var(--sub);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--faint)}
+.peek:hover{color:var(--fg)}
+.say .gift{margin:6px 0 4px;padding:14px 18px;border-radius:18px;background:var(--chip);font-size:16px;max-width:24em}
+.say .gift b{color:var(--mark)}
+.say .gift span{font-size:14px;color:var(--faint)}
+.fine{font-size:14px!important;color:var(--faint)!important}
+.by{margin:14px 0 0;display:flex;gap:14px;align-items:center;text-align:left;max-width:22em;padding:16px 18px;border-radius:22px;background:var(--chip)}
+.by img{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--mark)}
+.by figcaption{display:grid;gap:4px;min-width:0}
+.by b{font-size:16px;line-height:1.45;color:var(--fg)}
+.by span{font-size:13px;color:var(--sub)}
+.foot{display:grid;gap:8px;justify-items:center;padding-block:34px 44px;border-top:1px solid var(--line)}
+.foot .logo{height:52px}
+.foot p{margin:0;font-size:14px;color:var(--sub);letter-spacing:.3em;text-indent:.3em}
+.foot .ig{letter-spacing:0;text-indent:0;color:var(--faint)}
+.end-logo{display:block;height:30px;width:auto;margin:0 auto 4px}
+
+@media (min-width:860px){.p9 .hd{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<!-- ═════ 9 ═════ -->
+<main class="page p9" id="p9">
+<div class="wrap top"><img class="logo" src="logo.svg" alt="Sam 在嗎？" width="643" height="294"></div>
+<div class="wrap hd">
+<p class="eyebrow">剪接招式庫</p>
+<h1>同一段話。<br><span data-n="shown">25</span> 種剪法。</h1>
+<p class="lede"><span id="lede"></span><b>你的片也可以。</b></p>
+</div>
+<div class="mode" id="mode" role="group" aria-label="換一組影片"><button type="button" data-m="real" aria-pressed="true">真人口播</button><button type="button" data-m="ai" aria-pressed="false">AI 口播</button></div>
+<div class="slot9" id="slot9"></div>
+<div class="wrap cap9"><h2 id="name9"></h2><p id="why9"></p></div>
+<div class="strip" id="strip" role="group" aria-label="換一種剪法"></div>
+<p class="hint9 wrap" id="hint"></p>
+
+<section class="wrap say">
+<p class="big">字卡、動畫、音效。</p>
+<p>這支片裡的每一下，都是招式庫裡的一招。</p>
+</section>
+<section class="wrap say" id="cta9">
+<p class="big"><em><span data-n="movesTxt">500 多</span></em>招動畫。<br><em><span data-n="packsTxt">近 50</span></em> 個風格包。</p>
+<p>而且每週還在加。每一招的示範都能先看，免費領走的是做法：</p>
+<ul class="lines"><li><span data-n="movesTxt">500 多</span>招動畫，每招的完整做法</li><li><span data-n="packsTxt">近 50</span> 個風格包（這頁只示範 <span data-n="shown">25</span> 個）</li><li>自動配音效的程式</li><li>給 AI 的提示詞，隨使用經驗優化</li></ul>
+</section>
+<section class="wrap say">
+<p class="big">風格包，<br>只是起點。</p>
+<p><b>每一招動畫都是零件</b>，可以自由排列組合。<br>想用哪一招，跟 AI 說一句就好：</p>
+<p class="ask">「這句想用印章砸下來」</p>
+<p class="arrow" aria-hidden="true">↓</p>
+<p>一招一招換成你要的，<br><b>剪出只屬於你的風格。</b></p>
+</section>
+<section class="wrap say">
+<p class="big">交給你的 AI。</p>
+<p><b>怎麼用：</b>影片和字幕交給 Claude Code（電腦上用的 AI 工具），它逐句挑招式、做好字卡和動畫，你放進剪映、CapCut、Premiere 或達文西排。</p>
+<p><b>要先有：</b>一台電腦，和你自己的 Claude Pro（月費約 20 美金，另外付）。</p>
+<figure class="by"><img src="sam.jpg" alt="" width="240" height="240"><figcaption><b>這套是我們代操團隊每天幫客戶做片在用的。</b><span>Sam｜Sam 在嗎？全台社群影音代操</span></figcaption></figure>
+</section>
+<section class="wrap say buy">
+<p class="big">現在<em>免費</em>領。</p>
+<p>整套招式庫免費送，會持續更新。<br>IG 私訊 @sam.reels.tw「招式庫」，或加 LINE@ 傳「招式庫」就能領。</p>
+<a class="pill go" href="https://sam85510.github.io/demo/moves/" target="_blank" rel="noopener">看怎麼免費領</a>
+<p class="fine">要自己有 Claude Pro（約 650，付給 Claude 官方）。裝不起來可以 LINE 問我。</p>
+<div class="terms"><p class="terms-h">注意事項</p><ol><li>招式數、風格包數以你下載當下的版本為準。</li><li>「每週還在加」指的是每週更新給 AI 用的剪片說明（讓它更會挑招）；招式和風格包不是每週都加。</li><li>這頁的影片是用招式庫做的，你剪出來的樣子會依你的素材和指令不同。</li><li>Claude Pro 要另外付費，價格以 Claude 官方為準。</li><li>自己用、剪客戶或商業影片都可以；不能轉賣、不能重新包裝再散布。</li></ol></div>
+</section>
+<footer class="wrap foot"><img class="logo" src="logo.svg" alt="Sam 在嗎？" width="643" height="294"><p>全台社群影音代操</p><p class="ig">IG　@sam.reels.tw</p></footer>
+</main>
+
+<!-- 播放器本體：載入後搬進頁面正中那一格 -->
+<div class="stage muted paused" id="stage">
+<video id="v" playsinline muted preload="auto"></video>
+<button class="tap" id="tap" type="button" aria-label="播放或暫停"></button>
+<button class="snd" id="snd" type="button" aria-label="開關聲音"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M17 9.5l4 5M21 9.5l-4 5"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>點一下開聲音</span></button>
+<div class="bar"><i id="prog"></i></div>
+<div class="end" id="end" hidden>
+<img class="end-logo" src="logo.svg" alt="" width="643" height="294">
+<p class="end-k" id="end-k"></p>
+<p class="end-t" id="end-t"></p>
+<button class="end-go" id="end-go" type="button"></button>
+<button class="end-alt" id="end-next" type="button"></button>
+<button class="end-alt" id="end-again" type="button"></button>
+</div>
+</div>
+
+<script>
+// ───── 會變的數字和字都只改這裡 ─────
+const SET = {
+  moves: 520, packsAll: 49, price: 300, secs: 15,
+  url: 'https://sam85510.github.io/demo/moves/',
+  rawName: '沒包裝的原片',
+  rawWhy: '同一段口播，還沒加字卡、動畫、音效。',
+  // 兩組影片：真人拍的口播、AI 生成的口播，套同一批風格包
+  modes: {
+    real: {lede: '同一段口播，AI 照「招式庫」包成 {shown} 種風格。', hint: '左右滑，點一張換風格，片子從同一秒接著播'},
+    ai:   {lede: '連人都是 AI 生成的口播，一樣照「招式庫」包成 {shown} 種風格。', hint: '左右滑，點一張換風格。這組的人和聲音是 AI 生成的'}
+  },
+  endKicker: {p: '這是 {shown} 種剪法的其中一種', c: '這是 {cards} 種全屏圖卡的其中一種', raw: '這是還沒包裝的原片'},
+  endTitle: '招式庫裡有 <b>{movesTxt}招</b>動畫、<b>{packsTxt} 個</b>風格包，還在一直加',
+  endGo: '往下看整套有什麼 ↓', endNext: '換下一種看', endAgain: '再看一次'
+};
+const DATA = {"packs": [{"id": "variety", "name": "綜藝花字", "why": "綜藝體漸層花字、金句巨影縮入、紅色印章砸下、價錢逐字砸，音效只落在花字和大字上"}, {"id": "gridpaper", "name": "方格紙解說", "why": "米色方格紙、字放對話框、上方進度條；金句變章節頁大數字；虧損被紅線劃掉換成大紅金額"}, {"id": "news", "name": "新聞主播框", "why": "講者縮進新聞框、上方 LIVE 標籤；金句做成白色看板，關鍵字紅字黃螢光"}, {"id": "stepteach", "name": "一步一頁教學", "why": "暖白底一步一頁、講者縮成圓角小窗；虧損畫成折線、講到賺錢折上去變綠；廣告詞在提示框逐字打出、按送出變完成；百葉窗翻到結果頁"}, {"id": "tallword", "name": "細長字紅金卡", "why": "細長壓縮字貼在講者旁；金句切紅底金字標題卡，第二名、更努力畫底線"}, {"id": "darktech", "name": "暗底橘字科技", "why": "暗底配橘、講者放圓角框；標籤一字字打出；金句橘色擦過進暗底章節頁；數字被四個括號收攏上鎖"}, {"id": "cinema", "name": "黑邊電影感", "why": "上下黑邊、底片顆粒；金句切黑幕、明體字由左往右掃光拉開，配一聲低沉轟"}, {"id": "cards", "name": "色塊標題卡", "why": "頂端色塊標題、虧損那句變黑白；金句縮框綠底一層層疊字；反問那句一格推近；數字前快後慢跳出"}, {"id": "soft", "name": "日系手寫字", "why": "畫面調亮偏奶油、手寫字、慢慢推近；金句手寫置中、底下畫一條橘色手繪線；金額做成斜貼貼紙"}, {"id": "magazine", "name": "雜誌排版", "why": "白色雜誌外框、英文襯線刊頭；金句翻成白底襯線大標卡，字一個個從縫裡升起"}, {"id": "bigword", "name": "大字逐詞跳", "why": "粗明體大字一塊塊跳；金句變打字機字卡，故意打錯再刪；最後停一拍、大數字推鏡砸進來"}, {"id": "meme", "name": "迷因框", "why": "黑底上下字的迷因框，中間放影片；金句黃字堆疊、結果用【】標籤"}, {"id": "onetake", "name": "橘底條列口播", "why": "細黑體白字、橘底條列一條條疊；金句切米白卡，問句從中間切開露出答案；金額放大、旁邊迸出短線"}, {"id": "authority", "name": "黑金明體", "why": "暗色框配白明體標題和金細線；左上清單一條條加、最新一條先亮金；金色手寫簽名寫完拉出名牌細線；金句在奶油紙上從糊變清楚、墨慢慢暈開；金額空心字被金色由下漲滿"}, {"id": "clean", "name": "白底清單口播", "why": "頂部黑條兩行標題、全片只有黃色；清單一條條滑進來打勾，放大鏡滑過「一句話」；金句黑底白字，最後一行斜線掃成黃底黑字；結果像通知一則則疊下來"}, {"id": "review", "name": "黑底規格評測", "why": "畫面縮進中間、上下留黑；上方頁籤一格格換：斜體窄字規格、13 年、三個名次裡第二名浮起來、前後切換鈕一按數字換成 120 萬美元；下方半透明字帶，全片只有「因為我們更努力」一句黃字"}, {"id": "elegant", "name": "黑框慢字", "why": "黑底一行小襯線字開場；講者縮進黑框、字都放上方黑邊；舊說法被一條暖白線劃掉、線滑下去變成新說法的底線；金句在黑頁左右錯開升起，最後一句斜線掃過整頁反白、字像墨水暈開"}, {"id": "whitespace", "name": "留白一句話", "why": "講者壓成暗的黑白；重點切到純黑頁，一句一行逐字打出、一條細線陪著長，第二句被細線切開；金句換成白頁逐行累加；數字浮出後像心跳放大兩下"}, {"id": "explainer", "name": "紀錄片名牌", "why": "右上直排紅標籤、左下粗明體名牌（講到艾維斯才出名字）；虧損寫在舊紙卡上、講到賺錢原地翻面成黃卡；廣告詞放進整頁舊紙，放大鏡滑到第二名、更努力刷螢光筆；金額在上方黑底條下一行黃字落下"}, {"id": "energy", "name": "描邊大字快剪", "why": "細字幕配黃字紅邊大花字；虧損 13 年一個個字掉下來、講到賺錢就崩落；金句壓暗畫面一行行彈、更努力心跳兩下；金額在頭頂跟著閃電砸下來"}, {"id": "bigclaim", "name": "黃底大字業配", "why": "胸口超大粗黑邊字幕、關鍵詞變色放大；虧損 13 年紅色故障字、放大鏡滑過「廣告上的一句話」；金句做成私訊泡泡一則則疊；金額用刮刮樂刮出來再蓋斜紅標"}, {"id": "marquee", "name": "跑馬燈快剪", "why": "細高粗黑大字帶動態模糊滑進來、橘綠兩色；開頭疊相機對焦框，講到廣告跑一條橘色 LED 跑馬燈；金句切黑底，第二名拖出殘影、更努力時斜線掃成白底；金句前音樂停一下再重擊"}, {"id": "finance", "name": "綠標圖解", "why": "上下黑邊三段式、上面綠色塊標題拋問題；虧損跳出黃色大數字；二選一卡講到答案時對的變黃浮起、錯的打紅叉；廣告詞用粗明體打字機打出來；最後刮刮樂刮開 120 萬美元"}, {"id": "goldvlog", "name": "金黃字 vlog", "why": "青綠低飽和、金黃粗明字放在頭上空處；開頭黑場雙語時間卡；金句切黑場，字從很糊慢慢暈開變清楚；片尾講者縮小、帳單卡展開算總帳，最後手寫簽名"}, {"id": "home", "name": "頂標帶看字卡", "why": "粗明體白字柔影、重點整句變金黃；頂部小標一段換一個；放大鏡滑過「一句話」；吐槽切黑底圓框頭像；金句壓暗疊四行、最後一行心跳兩下；結果用底部面板滑上來"}], "cards": [{"id": "fc-bars", "name": "數字長條", "why": "深藍底，13 根虧損紅條往下，第 14 根綠條帶光衝上去"}, {"id": "fc-flow", "name": "流程圖", "why": "上卡虧損 13 年，箭頭掛「只改一句廣告」，下卡變綠砸出金額"}, {"id": "fc-iso", "name": "3D 等角場景", "why": "立體租車店小鎮慢慢轉，金幣從天掉下一疊疊長高"}, {"id": "fc-receipt", "name": "收據列印", "why": "結算收據一行行印出，金額跳到 120 萬，章蓋在留白處"}, {"id": "fc-sketch", "name": "手繪解說", "why": "筆記紙上邊講邊畫：下滑圖表、對話泡泡，最後塗螢光畫紅圈"}]};
+DATA.packs.forEach(x => x.kind = 'p'); DATA.cards.forEach(x => x.kind = 'c');
+const RAW = {id: 'raw', name: SET.rawName, why: SET.rawWhy, kind: 'p', raw: true};
+const ALL = [...DATA.packs, ...DATA.cards];
+const byId = Object.fromEntries(ALL.map(x => [x.id, x]));
+const $ = id => document.getElementById(id);
+const v = $('v'), stage = $('stage'), end = $('end');
+const START = {p: 7.6, c: 2.1};
+const AIG = {"authority": "c", "bigword": "b", "cards": "a", "cinema": "b", "clean": "a", "darktech": "b", "bigclaim": "b", "elegant": "c", "energy": "b", "explainer": "c", "fc-bars": "b", "fc-flow": "c", "fc-iso": "b", "fc-receipt": "a", "fc-sketch": "a", "finance": "a", "goldvlog": "b", "gridpaper": "c", "home": "a", "tallword": "a", "magazine": "c", "meme": "a", "news": "c", "onetake": "c", "review": "a", "marquee": "b", "soft": "a", "stepteach": "b", "variety": "a", "whitespace": "c"};   // AI 版每一包用的是哪一支底片（a b c 三支）
+let MODE = 'real';
+// 這個項目現在要播哪個檔：真人版用原檔名，AI 版前面加 ai-；AI 版的「原片」跟著那一包的底片走
+const fileOf = item => MODE === 'ai' ? (item.raw ? 'ai-raw-' + AIG[pack.id] : 'ai-' + item.id) : item.id;
+const startOf = item => MODE === 'ai' ? 0 : START[item.kind];
+const NUM = {...SET, shown: DATA.packs.length, cards: DATA.cards.length};
+// 招式庫會一直長，對外不寫死：差一點到整數就寫「近 500」，超過就寫「500 多」，SET 改數字這裡自己跟著變
+const about = n => { const st = n >= 100 ? 100 : 10, up = Math.ceil(n / st) * st; if (n % st === 0) return String(n); return (up - n <= st / 10) ? '近 ' + up : Math.floor(n / st) * st + ' 多'; };
+NUM.movesTxt = about(SET.moves); if (!NUM.movesTxt.endsWith('多')) NUM.movesTxt += ' '; NUM.packsTxt = about(SET.packsAll);
+const fill = s => s.replace(/\{(\w+)\}/g, (m, k) => NUM[k] ?? m);
+document.querySelectorAll('[data-n]').forEach(e => { e.textContent = NUM[e.dataset.n]; });
+document.querySelectorAll('.go').forEach(a => { a.href = SET.url; });
+
+let cur = DATA.packs[0], pack = cur, want = null, tries = 0, guard = 0, turn = 0, queued = false, touched = false;
+const blobs = {}, fetching = {};
+
+// 公開連結的片子不能邊下載邊跳秒，所以整支抓下來再放，抓失敗才退回直接播
+function getBlob(id){
+  if (blobs[id]) return Promise.resolve(blobs[id]);
+  return fetching[id] || (fetching[id] = fetch(id + '.mp4')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+    .then(b => (blobs[id] = URL.createObjectURL(b)))
+    .catch(() => { delete fetching[id]; return id + '.mp4'; }));
+}
+function prefetch(){
+  if (queued) return; queued = true;
+  const m = MODE;
+  (async () => { for (const i of [RAW, ...ALL]) { if (m !== MODE) return; await getBlob(fileOf(i)); } })();
+}
+function pop(el){ el.classList.remove('swapin'); void el.offsetWidth; el.classList.add('swapin'); }
+
+function mark(){
+  $('name9').textContent = cur.name; $('why9').textContent = cur.why; pop($('name9').parentNode);
+  if (MODE === 'ai' && thumbs.length) thumbs[0][0].src = 'ai-raw-' + AIG[pack.id] + '.jpg';   // AI 版的原片縮圖跟著這一包的底片
+  document.querySelectorAll('#strip button').forEach(b => {
+    const on = b.dataset.id === cur.id; b.setAttribute('aria-pressed', on);
+    if (on) { const s = b.parentNode, sr = s.getBoundingClientRect(), br = b.getBoundingClientRect(); s.scrollTo({left: s.scrollLeft + br.left - sr.left - sr.width / 2 + br.width / 2, behavior: 'smooth'}); }
+  });
+}
+
+// from 是 null 就接著現在的秒數（同一條時間線才接，不然從精華段開始）
+function choose(item, from, play){
+  // 真人版整組是同一段話，同一條時間線就接著播；AI 版只有「原片↔這一包」是同一支底片
+  const same = MODE === 'ai' ? (!!item.raw !== !!cur.raw && (item.raw || item === pack)) : cur.kind === item.kind;
+  cur = item; if (!item.raw) pack = item;
+  end.hidden = true;
+  const ticket = ++turn;
+  if (from === null) from = same ? resume() : startOf(item);
+  v.classList.add('swap');
+  mark();
+  const file = fileOf(item);
+  if (blobs[file]) return mount(file, from, play, blobs[file]);
+  if (play) v.play().catch(() => {});  // 手機要在點擊當下叫播放，等抓完再叫會被擋
+  getBlob(file).then(url => { if (ticket === turn) mount(file, from, play, url); });
+}
+function mount(file, from, play, url){
+  want = from; tries = 0;
+  v.poster = file + '.jpg'; v.src = url;
+  clearTimeout(guard); guard = setTimeout(done, 2500);
+  v.load();
+  if (play) v.play().catch(() => {});
+  settle();
+}
+// iPhone 在片子開始載入前跳秒會失效，所以補跳，最多三次
+function settle(){
+  if (want === null || !v.duration || v.seeking) return;
+  const t = Math.min(want, Math.max(0, v.duration - 0.1));
+  if (Math.abs(v.currentTime - t) > 0.6 && tries < 3) { tries++; v.currentTime = t; return; }
+  done();
+}
+function done(){ want = null; v.classList.remove('swap'); }
+function resume(){
+  const t = v.currentTime;
+  if (v.ended || !v.duration || t < 0.5 || t > v.duration - 0.4) return startOf(cur);
+  return t;
+}
+function nextOf(item){
+  const a = item.kind === 'c' ? DATA.cards : DATA.packs;
+  return a[(a.indexOf(item.raw ? pack : item) + 1) % a.length];
+}
+function soundOn(){ touched = true; v.muted = false; if (v.volume < 0.2) v.volume = 1; sync(); prefetch(); }
+function sync(){
+  stage.classList.toggle('muted', v.muted);
+  stage.classList.toggle('paused', v.paused && !v.ended);
+}
+
+// ── 播放器的手勢：第一下先開聲音，之後才是播放／暫停 ──
+$('tap').addEventListener('click', () => {
+  if (v.muted && !v.paused) return soundOn();
+  if (v.paused) { if (!touched) soundOn(); v.play().catch(() => {}); } else v.pause();
+});
+$('snd').addEventListener('click', () => { if (v.muted) soundOn(); else { v.muted = true; sync(); } });
+['play', 'pause', 'volumechange', 'ended'].forEach(e => v.addEventListener(e, sync));
+['loadedmetadata', 'canplay', 'playing', 'seeked'].forEach(e => v.addEventListener(e, settle));
+v.addEventListener('timeupdate', () => { if (v.duration) $('prog').style.width = (v.currentTime / v.duration * 100) + '%'; });
+v.addEventListener('play', prefetch);
+
+// ── 片尾：還沒開聲音（只是路過）就自己換下一種；開了聲音才出片尾卡 ──
+v.addEventListener('ended', () => {
+  if (v.classList.contains('swap')) return;
+  if (v.muted) return choose(nextOf(cur), 0, true);
+  $('end-k').textContent = fill(SET.endKicker[cur.raw ? 'raw' : cur.kind]);
+  $('end-t').innerHTML = fill(SET.endTitle);
+  $('end-go').textContent = SET.endGo; $('end-next').textContent = SET.endNext; $('end-again').textContent = SET.endAgain;
+  end.hidden = false;
+});
+['play', 'seeking'].forEach(e => v.addEventListener(e, () => { if (!v.ended) end.hidden = true; }));
+$('end-go').addEventListener('click', () => {
+  $('cta9').scrollIntoView({behavior: 'smooth', block: 'start'});
+  const g = document.querySelector('#p9 .go'); g.classList.remove('hit'); void g.offsetWidth; g.classList.add('hit');
+});
+$('end-next').addEventListener('click', () => choose(nextOf(cur), 0, true));
+$('end-again').addEventListener('click', () => { end.hidden = true; v.currentTime = 0; v.play().catch(() => {}); });
+
+const thumbs = [];
+// ── 下面那條縮圖 ──
+(function(){
+  const s = $('strip');
+  const add = (item, tag) => {
+    const b = document.createElement('button'), img = document.createElement('img');
+    b.type = 'button'; b.dataset.id = item.id; b.setAttribute('aria-label', item.name);
+    img.alt = ''; img.width = 360; img.height = 640; img.loading = 'lazy';
+    b.append(img); thumbs.push([img, item]);
+    if (tag) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = tag; b.append(t); }
+    b.addEventListener('click', () => { if (item !== cur) choose(item, null, true); else v.play().catch(() => {}); });
+    s.append(b);
+  };
+  add(RAW, '原片');
+  DATA.packs.forEach(x => add(x));
+  const g = document.createElement('span'); g.className = 'gap'; s.append(g);
+  DATA.cards.forEach(x => add(x));
+})();
+
+// ── 換一組影片：同一包留著，片子、縮圖、說明字一起換 ──
+function setMode(m, play){
+  MODE = m; queued = false;
+  document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  $('lede').textContent = fill(SET.modes[m].lede); $('hint').textContent = SET.modes[m].hint;
+  if (cur.raw) cur = pack;
+  thumbs.forEach(([img, item]) => { img.src = (m === 'ai' && item.raw ? 'ai-raw-' + AIG[pack.id] : fileOf(item)) + '.jpg'; });
+  const item = cur; cur = {kind: null};          // 換組一律從頭播，不接秒
+  choose(item, 0, play);
+  if (touched) prefetch();
+}
+document.querySelectorAll('#mode button').forEach(b => b.addEventListener('click', () => { if (b.dataset.m !== MODE) setMode(b.dataset.m, true); }));
+
+$('slot9').append(stage);
+setMode('real', true);            // 一進來就無聲自己播，一支接一支
+</script>
+
+</body></html>
