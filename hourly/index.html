@@ -11,7 +11,7 @@
 <style>
 :root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;
 --display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;color-scheme:dark}.brand .lk{display:none}.brand .lw{display:block}}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;color-scheme:dark}}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
 .wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
@@ -45,6 +45,7 @@ p{margin:0}.lead{color:var(--muted)}
 .note{font-size:14px;color:#555}
 .add{font:inherit;font-family:var(--display);font-weight:700;justify-self:start;background:var(--char);color:#fff;border:0;border-radius:999px;padding:8px 18px;cursor:pointer;transition:transform .15s}
 .add:active{transform:scale(.96)}
+@media (prefers-color-scheme:dark){.brand .lk{display:none}.brand .lw{display:block}}
 </style></head><body><div class="wrap">
 <div class="brand"><img class="lk" src="logo-k.svg" alt="Sam在嗎"><img class="lw" src="logo-w.svg" alt="Sam在嗎"></div>
 <header style="display:grid;gap:10px">
