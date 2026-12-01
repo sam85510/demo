@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>《把時間買回來》時薪算表｜哪些事該先交出去</title>
+<meta name="description" content="老闆自己做，可能是店裡最貴的員工。填你一年賺多少，算出你的時薪和「買回時薪」，再看哪些累活該先請人做。算法出自《把時間買回來》。">
+<meta property="og:title" content="《把時間買回來》時薪算表｜哪些事該先交出去">
+<meta property="og:description" content="填一個數字，算出你的時薪，看哪些事該先交出去。">
+<meta property="og:url" content="https://sam85510.github.io/demo/hourly/">
+<meta property="og:type" content="article"><meta property="og:locale" content="zh_TW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;
+--display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;color-scheme:dark}.lk{display:none}.lw{display:block!important}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+.brand img{height:34px;width:auto;display:block}.lw{display:none}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.3;text-wrap:balance}
+h1{font-size:28px;font-weight:900}
+p{margin:0}.lead{color:var(--muted)}
+.gift{background:var(--yellow);color:var(--ink);border-radius:18px;padding:22px 16px;display:grid;gap:16px;box-shadow:0 6px 0 var(--char)}
+.src{font-size:14px;opacity:.85}
+.stage{background:#fff;color:var(--ink);border-radius:12px;padding:14px;display:grid;gap:10px}
+.stage h4{font-size:19px}
+.stage label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.stage input[type=checkbox]{width:22px;height:22px;margin-top:3px;accent-color:var(--char);flex:none}
+.stage label:has(input:checked){color:#8a8677;text-decoration:line-through}
+.why{font-size:15px;background:#fffbe0;border-radius:8px;padding:8px 10px}
+.done{font-family:var(--display);font-weight:700;font-size:15px;color:#1f7a3f;min-height:1.2em;transition:opacity .3s}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;justify-items:start}
+.btn{display:inline-block;background:#06C755;color:#fff;font-weight:700;text-decoration:none;padding:10px 20px;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.foot{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.calc{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.calc input[type=number],.calc input[type=text]{font:inherit;font-size:17px;padding:8px 10px;border:2px solid var(--char);border-radius:8px;width:100%;min-width:0;background:#fff;color:var(--ink)}
+.num{font-family:var(--display);font-weight:900;font-size:26px;font-variant-numeric:tabular-nums}
+.tasks{display:grid;gap:8px}
+.task{display:grid;grid-template-columns:1fr 96px 40px;gap:8px;align-items:center}
+.del{font:inherit;font-size:18px;width:40px;height:40px;border:2px solid var(--char);border-radius:8px;background:#fff;color:#b33a2a;cursor:pointer}
+.verdict{font-size:14px;font-weight:700;grid-column:1/-1;margin-top:-4px}
+.ok{color:#1f7a3f}.no{color:#b33a2a}
+.note{font-size:14px;color:#555}
+.add{font:inherit;font-family:var(--display);font-weight:700;justify-self:start;background:var(--char);color:#fff;border:0;border-radius:999px;padding:8px 18px;cursor:pointer;transition:transform .15s}
+.add:active{transform:scale(.96)}
+</style></head><body><div class="wrap">
+<div class="brand"><img class="lk" src="logo-k.svg" alt="Sam在嗎"><img class="lw" src="logo-w.svg" alt="Sam在嗎"></div>
+<header style="display:grid;gap:10px">
+<h1>《把時間買回來》時薪算表</h1>
+<p class="lead">老闆什麼都自己做，可能是店裡最貴的員工。<br>填你一年賺多少，算出你的時薪，<br>再看哪些累活該先交出去。</p>
+</header>
+<div class="gift">
+<span class="src">算法出自《把時間買回來》（Buy Back Your Time）：你的時薪 ÷ 4 ＝ 可以花錢買回時間的上限</span>
+<div class="stage calc">
+<h4>① 你一小時值多少</h4>
+<div class="row"><label for="income">你自己一年賺到多少（萬元，不是營業額）</label><input type="number" id="income" value="200" min="0" inputmode="decimal" style="width:110px"></div>
+<div class="row"><label for="hours">你一年工作幾小時（不知道就填 2000：一週 40 小時 × 50 週）</label><input type="number" id="hours" value="2000" min="1" inputmode="numeric" style="width:110px"></div>
+<div class="row"><span>一年賺的 ÷ 工作小時 ＝ 你的時薪</span><span class="num" id="hourly">1,000</span></div>
+<div class="row"><span>÷ 4 ＝ 買回時薪（花這個價以內請人，就划算）</span><span class="num" id="buyback">250</span></div>
+<p class="why" id="wageNote">請人薪水不能低於法定最低時薪：2026 年 196 元，2027 年 205 元。</p>
+</div>
+<div class="stage calc">
+<h4>② 列出你每週在做的累活</h4>
+<p class="note">寫事情，填「請人做一小時要多少錢」，表會告訴你能不能先交出去。點格子可以改，按 ✕ 刪掉。</p>
+<div class="tasks" id="tasks"></div>
+<button type="button" id="addTask" class="add">＋ 新增一件</button>
+</div>
+<div class="stage calc">
+<h4>③ 省下的時間拿去做什麼</h4>
+<label for="plan" style="cursor:auto">寫一件會賺錢的事（例：回完還沒跟進的訂單）</label>
+<input type="text" id="plan" placeholder="寫不出來，先別請人">
+<p class="why">書裡的提醒：省下時間不夠，要先知道那段時間要拿去賺什麼。</p>
+</div>
+<p class="src">200 萬、1,000 元都是假設數字，換成你自己的；250 元不含勞健保等雇主成本。<br>最低時薪：勞動部最低工資公告。<br>這張表不會存，重開要重填。</p>
+</div>
+<section class="cta">
+<h3>算完不知道先交哪件？</h3>
+<p>加 LINE 官方帳號 @sam.reels.tw，把你的清單傳給我們。</p>
+<a class="btn" href="https://line.me/R/ti/p/@sam.reels.tw">加 LINE 聊聊</a>
+</section>
+<p class="foot">Sam在嗎｜全台社群影音代操　IG @sam.reels.tw　LINE @sam.reels.tw</p>
+</div>
+<script>
+(function(){
+  const fmt=n=>Math.round(n).toLocaleString('zh-TW');
+  const incomeEl=document.getElementById('income');
+  const tasks=[
+    {id:'t1',name:'洗備料桶、整理倉庫',price:200},
+    {id:'t2',name:'回 LINE 訂位、問價',price:220},
+    {id:'t3',name:'做菜單、貼文設計',price:400},
+    {id:'t4',name:'記帳、對發票',price:300},
+    {id:'t5',name:'',price:''}
+  ];
+  const box=document.getElementById('tasks');
+  function addRow(t){
+    const w=document.createElement('div');w.className='task';
+    w.innerHTML='<input type="text" id="'+t.id+'n" aria-label="事情" placeholder="再寫一件">'+
+      '<input type="number" id="'+t.id+'p" aria-label="一小時要多少錢" placeholder="元/小時" inputmode="numeric">'+
+      '<button type="button" class="del" aria-label="刪除這一件" title="刪除">✕</button>'+
+      '<span class="verdict" id="'+t.id+'v"></span>';
+    box.appendChild(w);
+    w.querySelector('#'+t.id+'n').value=t.name;
+    w.querySelector('#'+t.id+'p').value=t.price;
+    w.querySelector('.del').addEventListener('click',()=>{
+      const i=tasks.indexOf(t); if(i>-1) tasks.splice(i,1);
+      w.remove();
+    });
+    return w;
+  }
+  tasks.forEach(addRow);
+  let seq=tasks.length;
+  document.getElementById('addTask').addEventListener('click',()=>{
+    const t={id:'t'+(++seq),name:'',price:''};
+    tasks.push(t);
+    addRow(t).querySelector('input').focus();
+  });
+  function calc(){
+    const income=parseFloat(incomeEl.value)||0;
+    const hours=parseFloat(document.getElementById('hours').value)||2000;
+    const hourly=income*10000/hours, buy=Math.round(hourly/4);
+    document.getElementById('hourly').textContent=fmt(hourly);
+    document.getElementById('buyback').textContent=fmt(buy);
+    document.getElementById('wageNote').textContent = (income>0 && buy<196)
+      ? '你的買回時薪低於法定最低時薪 196 元：現在先別請人，先把時間拿去做賺錢的事。'
+      : '請人薪水不能低於法定最低時薪：2026 年 196 元，2027 年 205 元。';
+    tasks.forEach(t=>{
+      const n=document.getElementById(t.id+'n').value.trim();
+      const p=Math.round(parseFloat(document.getElementById(t.id+'p').value));
+      const v=document.getElementById(t.id+'v');
+      if(!n||isNaN(p)){v.textContent='';v.className='verdict';return;}
+      if(p<196){v.textContent='⚠ 低於最低時薪 196 元，這個價請不到人';v.className='verdict no';}
+      else if(p<=buy){v.textContent='✓ 先交出去：'+fmt(p)+' 元 ≤ 你的 '+fmt(buy)+' 元';v.className='verdict ok';}
+      else{v.textContent='✗ 先自己做：'+fmt(p)+' 元 > 你的 '+fmt(buy)+' 元';v.className='verdict no';}
+    });
+  }
+  document.addEventListener('input',calc);
+  calc();
+})();
+</script>
+</body></html>
