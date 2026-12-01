@@ -11,11 +11,11 @@
 <style>
 :root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;
 --display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;color-scheme:dark}.lk{display:none}.lw{display:block!important}}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;color-scheme:dark}.brand .lk{display:none}.brand .lw{display:block}}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
 .wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
-.brand img{height:34px;width:auto;display:block}.lw{display:none}
+.brand img{height:34px;width:auto;display:block}.brand .lw{display:none}
 h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.3;text-wrap:balance}
 h1{font-size:28px;font-weight:900}
 p{margin:0}.lead{color:var(--muted)}
