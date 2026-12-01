@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap&text=./12345%40ACIMOSacdelmorstuw%E2%86%90%E2%86%92%E2%8F%BB%E3%80%81%E3%80%82%E4%B8%80%E4%B8%8A%E4%B8%8B%E4%B8%8D%E4%B9%9F%E4%BA%86%E4%BB%80%E4%BB%A5%E4%BC%91%E4%BD%A0%E5%80%8B%E5%81%9A%E5%81%9C%E5%85%B7%E5%88%86%E5%8F%A5%E5%8F%B3%E5%90%88%E5%97%8E%E5%9C%A8%E5%AE%83%E5%AE%8C%E5%AF%86%E5%B0%8F%E5%B0%B1%E5%B7%A5%E5%B7%A6%E5%B8%B8%E5%B9%95%E5%BC%8F%E5%BC%B5%E5%BE%97%E6%80%8E%E6%84%8F%E6%88%91%E6%8C%89%E6%8E%89%E6%8F%90%E6%95%B4%E6%96%B7%E6%9C%83%E6%AC%A1%E6%AD%A3%E6%AE%B5%E6%AF%8F%E6%AF%94%E6%B1%BA%E6%B3%A8%E6%BB%91%E7%86%B1%E7%94%A8%E7%99%BC%E7%9A%84%E7%9C%A0%E7%9D%A1%E7%A2%BC%E7%A4%BA%E7%A8%8B%E7%AB%AF%E7%AC%AC%E7%AD%86%E7%B4%84%E7%B5%A6%E8%80%97%E8%85%A6%E8%93%8B%E8%9E%A2%E8%A3%9D%E8%A3%BD%E8%A4%87%E8%A6%81%E8%A7%A3%E8%A8%98%E8%A9%9E%E8%A9%B1%E8%AC%9B%E8%B2%BC%E8%B7%91%E8%B7%9F%E8%B7%B3%E8%BC%83%E8%BC%89%E9%81%A0%E9%82%84%E9%83%BD%E9%90%98%E9%96%8B%E9%97%94%E9%97%9C%E9%9B%BB%E9%9C%80%E9%BA%BC%E9%BB%9E%EF%BC%88%EF%BC%89%EF%BC%8B%EF%BC%8C%EF%BC%9A%EF%BC%9F%EF%BD%9C%F0%9F%94%A5"><meta name="description" content="筆電闔上 Claude Code 就停？一段提示詞做出「合蓋不休眠」選單列小工具。"><title>合蓋不休眠｜Sam在嗎</title><style>
+:root{--y:#FFD60A;--k:#000;--bg:#1d1d1b;--c:#2B2B28;--w:#f4f2ea;--or:#D97757}
+*{box-sizing:border-box;min-width:0}body{overflow-x:hidden}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--w);font-family:"Noto Serif TC","Songti TC","PingFang TC",serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.ui{position:fixed;inset:0;z-index:-1;opacity:.35;filter:blur(2px);background:
+linear-gradient(90deg,#2a2a27 0 120px,transparent 120px),
+repeating-linear-gradient(180deg,transparent 0 30px,#3a3a36 30px 38px,transparent 38px 64px);background-size:100% 100%,100% 64px}
+.ui:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,transparent 0,var(--bg) 75%)}
+.hl{display:inline;background:var(--y);color:var(--k);font-weight:900;padding:.08em .28em;line-height:1.55;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.y{color:var(--y);font-weight:700}
+.sans{font-family:-apple-system,"PingFang TC",sans-serif}
+.box{background:rgba(20,20,18,.85);border:1px solid #3d3d39;border-radius:12px;padding:14px 16px;font-weight:700}
+.win{background:#f7f6f2;color:#1d1d1b;border-radius:14px;padding:12px 14px 14px;font-family:-apple-system,"PingFang TC",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.win .t{font-size:12px;color:#8a8880;margin-bottom:6px}
+.win pre{white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font:13px/1.75 ui-monospace,Menlo,monospace;margin:0;max-height:260px;overflow:auto;color:#2b2b28}
+.send{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:10px;border-top:1px solid #e3e1d9;padding-top:10px}
+.send span{font-size:14px;color:#6b6a65}
+.cp{font:inherit;font-weight:800;font-size:15px;border:none;border-radius:10px;padding:10px 16px;background:var(--or);color:#fff;cursor:pointer;transition:transform .1s,background .2s}
+.cp:active{transform:scale(.96)}.cp.ok{background:#3b8b4b}
+.stk{width:150px;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.foot{display:flex;align-items:center;gap:8px;font:600 14px -apple-system,"PingFang TC",sans-serif;color:#d8d6ce}
+.foot img{height:18px}.foot .n{margin-left:auto}
+.bar{height:3px;background:#4a4a45;border-radius:2px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--y);transition:width .3s}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease}.fade.on{opacity:1;transform:none}
+</style><style>body{display:flex;flex-direction:column;min-height:100vh;justify-content:center}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:20px calc(50% - 200px);scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 400px;max-width:88vw;scroll-snap-align:center;background:rgba(29,29,27,.85);border:1px solid #33332f;border-radius:6px;padding:24px 20px 16px;min-height:600px;display:flex;flex-direction:column;transition:transform .3s,opacity .3s}
+.sl .in{flex:1}.sl .stk{align-self:flex-end;margin:-10px 0 8px;width:130px}.sl .win pre{max-height:150px}
+.hint{text-align:center;font:600 14px -apple-system,"PingFang TC",sans-serif;color:#a8a69e;padding-bottom:16px}
+@media(max-width:460px){.track{padding:20px 6vw}}</style></head><body><div class="ui"></div><div class="track"><section class="sl"><div class="in"><h1 style="font-size:40px;line-height:1.35;margin:0 0 18px">筆電一闔上，<br>Claude Code<br><span class="hl">就停了。</span></h1><p style="font-size:19px;font-weight:700">我跟 AI 講一句話，<br>做了一個<span class="y">小工具</span>解決。</p></div><img class="stk" src="img/a01.png" alt=""><div class="foot"><img src="img/logo-w.svg" alt=""> @sam.reels.tw<span class="n">1/5</span></div><div class="bar"><i style="width:20%"></i></div></section><section class="sl"><div class="in"><h2 style="font-size:30px;margin:0 0 14px"><span class="hl">它做什麼？</span></h2><div class="box" style="font-size:18px">點一下，<span class="y">蓋上螢幕電腦也不睡</span>。<br>下載、遠端、跑程式都不會斷。</div></div><img class="stk" src="img/a03.png" alt=""><div class="foot"><img src="img/logo-w.svg" alt=""> @sam.reels.tw<span class="n">2/5</span></div><div class="bar"><i style="width:40%"></i></div></section><section class="sl"><div class="in"><h2 style="font-size:30px;margin:0 0 14px"><span class="hl">你需要：</span></h2><div class="box" style="font-size:17px">Mac（macOS 13 以上）<br>＋ <span class="y">Claude Code</span><br>每次開關會跳<span class="y">電腦密碼</span>，正常的。</div></div><img class="stk" src="img/a04.png" alt=""><div class="foot"><img src="img/logo-w.svg" alt=""> @sam.reels.tw<span class="n">3/5</span></div><div class="bar"><i style="width:60%"></i></div></section><section class="sl"><div class="in"><h2 style="font-size:30px;margin:0 0 14px"><span class="hl">怎麼裝？</span></h2><p style="font-size:17px;font-weight:700;margin:0 0 12px">按<span class="y">複製</span>，整段貼給 Claude Code，約 5 分鐘。</p><div class="win"><div class="t">Claude Code</div><pre id="txt">請幫我做一個 macOS 選單列小程式「合蓋不休眠」，放在 ~/Applications/合蓋不休眠/（Swift＋AppKit，單一 main.swift，不用 Xcode 專案）：
+1. 只出現在選單列，不出現在 Dock（setActivationPolicy(.accessory)，Info.plist 加 LSUIElement=true）。
+2. 原理：用 /usr/bin/pmset -a disablesleep 1／0 開關「蓋螢幕不休眠」；讀 pmset -g 裡的 SleepDisabled 判斷現在是開還是關，每 5 秒更新一次。
+3. 圖示：關的時候用 SF Symbol「moon.zzz」，開的時候用「laptopcomputer」加文字「ON」。
+4. 左鍵點圖示＝切換開關。改設定要管理員權限：用 osascript 的 do shell script "…" with administrator privileges，每次跳系統密碼框。不要設定免密碼，不要動 /etc/sudoers。
+5. 右鍵點圖示＝選單：顯示目前狀態，加一個「結束（會恢復正常休眠）」；結束時如果是開著，先設回 disablesleep 0 再關。
+6. 編譯：swiftc -O -target arm64-apple-macos13.0 main.swift -o 合蓋不休眠.app/Contents/MacOS/LidAwake（Intel Mac 改 x86_64-apple-macos13.0），補 Info.plist（CFBundleExecutable=LidAwake），最後 codesign --force --sign - 合蓋不休眠.app。
+7. 做好幫我打開，告訴我選單列的圖示長怎樣；要開機自動開，教我到「系統設定 → 一般 → 登入項目」加進去。</pre><div class="send"><span>整段貼給 Claude Code</span><button class="cp">複製提示詞</button></div></div></div><img class="stk" src="img/a06.png" alt=""><div class="foot"><img src="img/logo-w.svg" alt=""> @sam.reels.tw<span class="n">4/5</span></div><div class="bar"><i style="width:80%"></i></div></section><section class="sl"><div class="in"><h2 style="font-size:30px;margin:0 0 14px"><span class="hl">要注意：</span></h2><div class="box sans" style="font-size:15px;margin-bottom:8px">🔥 闔上還在跑，會<span class="y">發熱、比較耗電</span>。</div><div class="box sans" style="font-size:15px">⏻ 用完記得<span class="y">點一下關掉</span>。</div></div><img class="stk" src="img/a08.png" alt=""><div class="foot"><img src="img/logo-w.svg" alt=""> @sam.reels.tw<span class="n">5/5</span></div><div class="bar"><i style="width:100%"></i></div></section></div><div class="hint">← 左右滑，第 4 張按複製 →</div><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{const t=document.getElementById('txt').innerText;const l=b.textContent;
+try{await navigator.clipboard.writeText(t)}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('txt'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}
+b.textContent='已複製 ✓';b.classList.add('ok');setTimeout(()=>{b.textContent=l;b.classList.remove('ok')},2500)});
+</script></body></html>
