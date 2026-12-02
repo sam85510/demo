@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SEO 兩個工具中文用法｜Google 找不找得到你、AI 推不推薦你</title>
+<meta name="description" content="兩個免費開源工具的中文用法：一個查 Google 搜尋資料，一個查 AI 會不會推薦你。附可整段複製給 Claude 的安裝提示詞。">
+<meta property="og:title" content="SEO 兩個工具中文用法">
+<meta property="og:description" content="一個查 Google 找不找得到你，一個查 AI 推不推薦你。複製提示詞貼給 Claude 就能裝。">
+<meta property="og:url" content="https://sam85510.github.io/demo/seo/">
+<meta property="og:type" content="article"><meta property="og:locale" content="zh_TW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;--code:#f4f1e4;
+--display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;--code:#1f1f1c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+.brand img{height:34px;width:auto;display:block}.brand .lw{display:none}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.3;text-wrap:balance}
+h1{font-size:28px;font-weight:900}h2{font-size:22px}
+p{margin:0}.lead{color:var(--muted)}
+a{color:inherit}
+.fast{background:var(--yellow);color:var(--ink);border-radius:18px;padding:18px 16px;display:grid;gap:8px;box-shadow:0 6px 0 var(--char)}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;display:grid;gap:12px}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:2px 12px;justify-self:start}
+.does{font-weight:500}
+ul{margin:0;padding-left:1.2em}li{margin:2px 0}
+.step{font-family:var(--display);font-weight:700}
+.box{position:relative;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:12px 12px 52px}
+.box pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.6}
+.copy{position:absolute;right:10px;bottom:10px;border:0;background:var(--char);color:#fff;font:700 15px var(--body);padding:8px 16px;border-radius:999px;cursor:pointer;transition:transform .15s,background .2s}
+.copy:active{transform:scale(.96)}.copy.ok{background:#1f7a3f}
+.note{font-size:15px;color:var(--muted)}.note code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;word-break:break-all}
+.src{font-size:15px;display:grid;gap:4px}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;justify-items:start}
+.btn{display:inline-block;background:#06C755;color:#fff;font-weight:700;text-decoration:none;padding:10px 20px;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.foot{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-color-scheme:dark){.brand .lk{display:none}.brand .lw{display:block}}
+</style></head><body><div class="wrap">
+<div class="brand"><img class="lk" src="logo-k.svg" alt="Sam在嗎"><img class="lw" src="logo-w.svg" alt="Sam在嗎"></div>
+<header style="display:grid;gap:10px">
+<h1>SEO 兩個工具中文用法</h1>
+<p class="lead">一個查 Google 找不找得到你，<br>一個查 AI 會不會推薦你。<br>兩個都免費、開源，裝在 Claude Code 裡用。</p>
+</header>
+
+<section class="fast">
+<h3>最快的裝法</h3>
+<p>把這一頁的網址整個貼給 Claude Code，跟它說：「照這頁幫我裝」。</p>
+</section>
+
+<section style="display:grid;gap:6px">
+<h2>開始前要有</h2>
+<ul>
+<li>Claude 付費方案（Pro 以上）</li>
+<li>電腦上裝好 Claude Code（電腦版的 Claude 程式，Mac、Windows 都有，不是聊天網頁）</li>
+<li>一個網站（官網、部落格、網路商店都算）</li>
+</ul>
+</section>
+
+<section class="tool">
+<span class="tag">工具 1</span>
+<h2>查 Google：Search Console 連線</h2>
+<p class="does">讓 Claude 直接讀你網站在 Google 的資料：客人搜哪些字找到你、點了幾次、哪一頁沒被 Google 收進去。</p>
+<p class="note">要先把網站加進 Google Search Console（Google 的免費後台）。還沒加的，Claude 也能帶你加。Portaly 這類別人的平台頁加不進去，只能用工具 2。</p>
+<p class="step">把這段複製，貼給 Claude Code：</p>
+<div class="box"><pre id="p1">請幫我安裝 Google Search Console 的 MCP：
+https://github.com/AminForou/mcp-gsc
+
+1. 照它說明裡的 uvx 方式裝，只開唯讀，不要開 GSC_ALLOW_DESTRUCTIVE。
+2. Google Cloud 那邊的 OAuth 憑證要我自己在網頁上按，請用中文一步一步帶我，每一步等我說「好了」再往下。同意畫面記得提醒我把自己的 Gmail 加成測試使用者。下載的憑證檔我只告訴你放在哪，不會把內容貼給你。
+3. 裝好後如果要重開 Claude Code，提醒我。重開後先呼叫 get_capabilities 確認有連上，再列出我的網站，查最近 28 天帶來最多點擊的 10 個搜尋字，用中文表格給我看。</pre>
+<button class="copy" type="button" data-t="p1">複製</button></div>
+<p class="note">第一次設定要在 Google 網頁上按一連串步驟，建議預留 30 分鐘。最後會跳出 Google 登入，登你管網站的那個帳號。</p>
+<p class="note">過程中 Claude 會問「要不要讓它執行這個指令」，這是正常的確認。</p>
+</section>
+
+<section class="tool">
+<span class="tag">工具 2</span>
+<h2>查 AI：NotFair</h2>
+<p class="does">檢查 ChatGPT、Gemini、Google AI 摘要這些 AI 讀不讀得到你的網站、好不好引用，告訴你哪裡要改，AI 才容易推薦你。</p>
+<p class="step">把這段複製，貼給 Claude Code（網址換成你的）：</p>
+<div class="box"><pre id="p2">請幫我安裝 NotFair 外掛：
+https://github.com/nowork-studio/notfair-plugin
+
+1. 照它說明裡 Claude Code 的裝法裝（marketplace 加 nowork-studio/notfair-plugin，再裝 notfair@nowork-studio）。你沒辦法直接裝的話，告訴我要自己打哪兩行。
+2. 裝好要重開 Claude Code 的話，提醒我。
+3. 重開後用 geo-optimizer 檢查我的網站：<你的網址>
+先只看、不要改任何東西：AI 爬蟲有沒有被擋、哪幾頁 AI 好引用、哪裡要改，用中文列給我，最重要的放最前面。</pre>
+<button class="copy" type="button" data-t="p2">複製</button></div>
+<p class="note">Claude 沒辦法自己裝的話，在 Claude Code 依序打這兩行：<br><code>/plugin marketplace add nowork-studio/notfair-plugin</code><br><code>/plugin install notfair@nowork-studio</code></p>
+<p class="note">只檢查公開網站不用另外登入。要連 Google Ads、GA4 這類帳號資料，才要登入 NotFair 帳號（第三方服務，規定看它們官網）。</p>
+</section>
+
+<section class="src">
+<h2>出處與授權</h2>
+<p>兩個工具都不是我們做的，這頁只整理中文用法；有出入以原作者頁為準。</p>
+<p>・Search Console 連線（mcp-gsc）：Amin Foroutan，MIT 授權<br><a href="https://github.com/AminForou/mcp-gsc">github.com/AminForou/mcp-gsc</a></p>
+<p>・NotFair 外掛（notfair-plugin）：nowork-studio（版權標示 Toprank Contributors），MIT 授權<br><a href="https://github.com/nowork-studio/notfair-plugin">github.com/nowork-studio/notfair-plugin</a></p>
+</section>
+
+<section class="cta">
+<h3>裝到一半卡住？</h3>
+<p>加 LINE 官方帳號 @sam.reels.tw，截圖卡住的畫面給我們看。</p>
+<a class="btn" href="https://line.me/R/ti/p/@sam.reels.tw">加 LINE 問問</a>
+</section>
+<p class="foot">Sam在嗎｜全台社群影音代操</p>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.t), t=el.innerText;
+    function ok(){b.textContent='已複製';b.classList.add('ok');setTimeout(function(){b.textContent='複製';b.classList.remove('ok')},1800)}
+    function fallback(){try{var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);if(document.execCommand('copy')){ok()}else{b.textContent='請長按選取'}}catch(e){b.textContent='請長按選取'}}
+    try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fallback)}else{fallback()}}catch(e){fallback()}
+  });
+});
+</script>
+</body></html>
