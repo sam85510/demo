@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>「哪個在拖累你」AI 算表提示詞｜找出店裡最拖累的時段和品項</title>
+<meta name="description" content="找出店裡最拖累的時段和品項。複製整段貼到 ChatGPT、Claude、Grok、Gemini，AI 一題一題問你、幫你算。">
+<meta property="og:title" content="「哪個在拖累你」AI 算表提示詞">
+<meta property="og:url" content="https://sam85510.github.io/demo/check-ai/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;--code:#f4f1e4;
+--display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;--code:#1f1f1c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+.brand img{height:34px;width:auto;display:block}.brand .lw{display:none}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.3;text-wrap:balance}
+h1{font-size:28px;font-weight:900}h2{font-size:22px}
+p{margin:0}.lead{color:var(--muted)}
+a{color:inherit}
+.fast{background:var(--yellow);color:var(--ink);border-radius:18px;padding:18px 16px;display:grid;gap:8px;box-shadow:0 6px 0 var(--char)}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;display:grid;gap:12px}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:2px 12px;justify-self:start}
+.does{font-weight:500}
+ul{margin:0;padding-left:1.2em}li{margin:2px 0}
+.step{font-family:var(--display);font-weight:700}
+.box{position:relative;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:12px 12px 52px}
+.box pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.6}
+.copy{position:absolute;right:10px;bottom:10px;border:0;background:var(--char);color:#fff;font:700 15px var(--body);padding:8px 16px;border-radius:999px;cursor:pointer;transition:transform .15s,background .2s}
+.copy:active{transform:scale(.96)}.copy.ok{background:#1f7a3f}
+.note{font-size:15px;color:var(--muted)}.note code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;word-break:break-all}
+.src{font-size:15px;display:grid;gap:4px}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;justify-items:start}
+.btn{display:inline-block;background:#06C755;color:#fff;font-weight:700;text-decoration:none;padding:10px 20px;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.foot{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-color-scheme:dark){.brand .lk{display:none}.brand .lw{display:block}}
+</style><style>.ai{display:flex;flex-wrap:wrap;gap:8px}.ai a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:500;font-size:15px}.steps{margin:0;padding-left:1.4em}</style></head><body><div class="wrap">
+<div class="brand"><img class="lk" src="logo-k.svg" alt="Sam在嗎"><img class="lw" src="logo-w.svg" alt="Sam在嗎"></div>
+<header style="display:grid;gap:10px"><h1>「哪個在拖累你」AI 算表提示詞</h1><p class="lead">貼到你的 AI，它會一題一題問你，<br>算出哪個時段、哪個品項最拖累你，<br>收掉一個月多留還是少留多少。</p></header>
+<section class="fast"><h3>三步用法</h3><ol class="steps"><li>按下面「複製整段」</li><li>打開你常用的 AI（下面任一個）</li><li>貼上送出，照它問的回答就好，說「大概」也可以</li></ol></section>
+<div class="ai"><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://grok.com/" target="_blank" rel="noopener">Grok</a><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a></div>
+<section class="tool"><span class="tag">提示詞</span><p class="note">有「快速版」（3 題，1 分鐘）和「精算版」（多問幾題，比較準），AI 會先問你要哪一種。各行各業都能用。</p>
+<div class="box"><pre id="p">你是我的算帳助手，幫我找出店裡最拖累的時段和品項。
+規則：一次只問一題，等我回答再問下一題；我說「大概」就照大概算；我說不知道，就用你依我這行估的數字，並告訴我用了多少；用詞換成我這行的（餐飲說食材，零售說進貨，美髮說耗材）；一個月先用 26 天算，我有說開幾天就照我的。
+先問兩題：我做什麼生意？要「快速版」（3 題，粗估）還是「精算版」（再多 4 題，比較準）？
+
+【快速版】
+1 一天分哪幾個時段（最多 4 個）？每個時段一天大概賣多少錢、開幾小時、排幾個人？（例：下午，2000 元，3 小時，2 人）
+2 請一個人一小時多少錢？（月薪請換成一小時多少；抽成制就說抽幾成）
+3 成本（食材／進貨／耗材）大概占營業額幾成？
+每個時段算：
+・人事＝人數×時薪×小時（抽成制＝營業額×抽成成數）
+・一天留下＝營業額×(1−成本成數)−人事
+・一小時留下＝一天留下÷小時，最少的就是最拖累的時段
+・收掉它一個月差多少＝（人事−營業額×(1−成本成數)）×天數。正數是收掉「多留」，負數是收掉「少留」，負數就明講不建議收。
+快速版先當作收掉後這些人事都不用付，結論要寫出這個前提。
+
+【精算版】針對最拖累的時段再問：
+4 收掉後，這時段的薪水真的不用付嗎？（時薪、抽成＝不用付；月薪、老闆自己顧＝還是要付）
+5 這時段的水電一天大概多少？（不知道算 0）
+6 收掉後，幾成客人會改到別的時段來？（不知道算 3 成）
+7 主要品項（最多 3 個）各自的售價、一份成本、做一份幾分鐘？
+重算：
+・收掉一天差多少＝不用付的人事＋水電−營業額×(1−成本成數)×(1−轉來成數)；抽成制再減「營業額×轉來成數×抽成成數」。乘天數，正數多留、負數少留。
+・每項每分鐘賺＝（售價−成本）÷分鐘，排出最少的一項。
+
+算完列出算式和數字，再用一句話結論：
+「最拖累你的是＿＿，一小時只留下＿＿元；收掉它，一個月大約多留（或少留）＿＿元。」
+再給一個不用收掉、也能先試的改法。
+最後提醒：這是估算，還沒扣房租這類固定開銷，不保證結果。
+</pre><button class="copy" onclick="cp(this)">複製整段</button></div></section>
+<p class="note">這是估算，不保證結果。算式是 Sam在嗎 自己設計的，不是研究結論。</p>
+<section class="cta"><p>算出來想找人討論，或卡住了，直接 LINE 問我 👇</p><a class="btn" href="https://line.me/R/ti/p/@sam.reels.tw">加 LINE@ 問 Sam</a></section>
+<p class="foot">Sam在嗎｜幫老闆解決社群行銷、線上獲客</p>
+</div><script>
+function cp(b){const t=document.getElementById('p').innerText;const done=()=>{b.textContent='已複製';b.classList.add('ok');setTimeout(()=>{b.textContent='複製整段';b.classList.remove('ok')},1600)};
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(()=>fb(t,done))}else fb(t,done)}
+function fb(t,done){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}
+</script></body></html>
