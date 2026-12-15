@@ -45,6 +45,20 @@ ul.ok li:before{content:"✓";position:absolute;left:14px;top:12px;width:22px;he
 .small{font-size:14px;color:var(--mu);text-align:center;margin:10px 0 0}
 .foot{display:flex;align-items:center;gap:10px;margin-top:48px;color:#d8d6ce;font-weight:600;font-size:15px}
 .foot img{height:20px}
+.bc{margin:48px 0 8px;background:linear-gradient(180deg,#232321,#1a1a18);border:1px solid var(--line);border-radius:18px;padding:18px 14px 16px}
+.bc-kicker{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--y)}
+.bc-head{display:flex;align-items:center;gap:12px}
+.bc-head img{width:56px;height:56px;border-radius:13px;flex:none}
+.bc-head b{font-size:28px;line-height:1.1;letter-spacing:.2px}
+.bc-beta{display:inline-block;margin-left:8px;vertical-align:4px;font-size:12px;font-weight:700;color:#000;background:var(--y);border-radius:5px;padding:1px 7px;line-height:1.6}
+.bc-tag{font-size:21px;line-height:1.55;margin:14px 0 6px}
+.bc-sub{margin:0 0 14px;font-size:15px;color:#dcdad2;line-height:1.7}
+.bc-shot{margin:0 0 10px}
+.bc-shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #3a3a36;background:#000}
+.bc-shot figcaption{font-size:13px;color:var(--mu);margin:6px 2px 0;line-height:1.5}
+.bc-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.bc-btns{display:flex;flex-direction:column;gap:10px;margin:8px 0 0}
+.bc-note{font-size:13px;color:var(--mu);margin:10px 2px 0;line-height:1.6}
 a:focus-visible{outline:2px solid var(--y);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.dots i,.tool,.btn{transition:none}}
 </style></head><body><main>
@@ -84,6 +98,24 @@ a:focus-visible{outline:2px solid var(--y);outline-offset:2px}
 <a class="btn b1" href="https://ig.me/m/sam.reels.tw">IG 私訊我，按「領免費工具」<small>追蹤 @sam.reels.tw 就送下載連結</small></a>
 </div>
 <p class="small">或到<a href="https://www.instagram.com/p/DfTcXJ8nH-W/" style="color:var(--y)">角色機那篇貼文</a>留言「角色機」，我私訊給你。</p>
+
+<section class="bc" aria-label="也免費：BridgeCLI">
+<p class="bc-kicker">也免費</p>
+<div class="bc-head"><img src="bc-icon.png" alt="" width="56" height="56"><div><b>BridgeCLI</b><span class="bc-beta">Beta</span></div></div>
+<p class="bc-tag serif"><span class="hl">換一家 AI 接著做，不用從頭講</span></p>
+<p class="bc-sub">Claude 額度用完了？換另一個帳號或 Codex 接著做。確認後，新的 AI 會讀到最近的對話內容。</p>
+<figure class="bc-shot"><img src="bc-main.webp" alt="BridgeCLI 畫面：左邊是各家 AI 的對話清單，右邊是換成 Codex 後接著做的對話" width="1200" height="750" loading="lazy"></figure>
+<figure class="bc-shot bc-zoom"><img src="bc-zoom.webp" alt="對話中間標著「從這裡換成 Codex」，Codex 回「接到了，前面的比較表我都看過」" width="1000" height="288" loading="lazy"><figcaption>換過去，接手的 AI 讀到最近的對話</figcaption></figure>
+<div class="bc-two">
+<figure class="bc-shot"><img src="bc-switch.webp" alt="換家視窗：列出兩邊權限哪裡不一樣" width="480" height="472" loading="lazy"><figcaption>換之前，先列出權限哪裡不同</figcaption></figure>
+<figure class="bc-shot"><img src="bc-phone.webp" alt="手機畫面：上方是各帳號用量，下面是對話清單" width="390" height="400" loading="lazy"><figcaption>手機也能看，各帳號用量一眼看到</figcaption></figure>
+</div>
+<div class="bc-btns">
+<a class="btn b1" href="https://drive.google.com/file/d/1erm7x22DQpz36WKRZu5ZK6CcFnb7s0Fs/view">看介紹簡報<small>第 10 頁教安裝</small></a>
+<a class="btn b2" href="https://github.com/sam85510/bridgecli#需要什麼">到 GitHub 看中文安裝說明</a>
+</div>
+<p class="bc-note">工具免費，AI 費用照各家方案。要 Mac 或 Linux，先裝好並登入要用的 AI 終端機工具。</p>
+</section>
 
 <h2 class="serif"><span class="hl">也免費：剪接招式庫</span></h2>
 <a class="line" href="https://sam85510.github.io/demo/moves/"><div>500 多招短影音剪接招式，Claude 照招幫你剪<br><b>看怎麼領 →</b></div></a>
