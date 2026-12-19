@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>講中文檢查 Claude Code 提示詞｜Claude 一直講英文怎麼辦</title>
+<meta name="description" content="Claude Code 寫了請用中文還是會回英文？複製這段提示詞貼給 Claude Code，它會自己裝好檢查，每次回完抓到整句英文就叫它用繁體中文重寫。">
+<meta property="og:title" content="講中文檢查 Claude Code 提示詞">
+<meta property="og:description" content="貼給 Claude Code，它回英文就叫它重寫成繁體中文。">
+<meta property="og:url" content="https://sam85510.github.io/demo/speak-chinese/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{--yellow:#FFD60A;--ink:#1d1d1b;--char:#2B2B28;--bg:#FAF8F0;--card:#fff;--fg:#1d1d1b;--muted:#6b6858;--line:#E6E1CC;--code:#f4f1e4;
+--display:"Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--card:#262623;--fg:#F2EFE4;--muted:#a8a493;--line:#3a3934;--code:#1f1f1c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.7;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+.brand img{height:34px;width:auto;display:block}.brand .lw{display:none}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.3;text-wrap:balance}
+h1{font-size:28px;font-weight:900}h2{font-size:22px}
+p{margin:0}.lead{color:var(--muted)}
+a{color:inherit}
+.fast{background:var(--yellow);color:var(--ink);border-radius:18px;padding:18px 16px;display:grid;gap:8px;box-shadow:0 6px 0 var(--char)}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;display:grid;gap:12px}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:2px 12px;justify-self:start}
+.does{font-weight:500}
+ul{margin:0;padding-left:1.2em}li{margin:2px 0}
+.step{font-family:var(--display);font-weight:700}
+.box{position:relative;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:12px 12px 52px}
+.box pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.6}
+.copy{position:absolute;right:10px;bottom:10px;border:0;background:var(--char);color:#fff;font:700 15px var(--body);padding:8px 16px;border-radius:999px;cursor:pointer;transition:transform .15s,background .2s}
+.copy:active{transform:scale(.96)}.copy.ok{background:#1f7a3f}
+.note{font-size:15px;color:var(--muted)}.note code{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;word-break:break-all}
+.src{font-size:15px;display:grid;gap:4px}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;justify-items:start}
+.btn{display:inline-block;background:#06C755;color:#fff;font-weight:700;text-decoration:none;padding:10px 20px;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.foot{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-color-scheme:dark){.brand .lk{display:none}.brand .lw{display:block}}
+</style><style>.ai{display:flex;flex-wrap:wrap;gap:8px}.ai a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:500;font-size:15px}.steps{margin:0;padding-left:1.4em}</style><style>.copy.top{position:static;justify-self:start}.copy.bad{background:#b3261e}.steps{margin:0;padding-left:1.4em}</style></head><body><div class="wrap">
+<div class="brand"><img class="lk" src="logo-k.svg" alt="Sam在嗎"><img class="lw" src="logo-w.svg" alt="Sam在嗎"></div>
+<header style="display:grid;gap:10px"><h1>Claude Code 講中文檢查提示詞</h1><p>嗨，這是影片裡的「講中文檢查」提示詞。</p><p class="lead">只在 CLAUDE.md 寫「請用中文」，Claude 還是會偶爾回英文。這支會在它每次回完時檢查，抓到就叫它重寫。</p></header>
+<section class="fast"><h3>怎麼用</h3><ol class="steps"><li>用電腦開這個網頁，按「複製整段」，打開 Claude Code 貼上送出</li><li>它會先備份你的設定、裝好、測過</li><li>裝好後重開 Claude Code</li></ol><button class="copy top" onclick="cp(this)">複製整段</button><p>不想用了，跟它說「把講中文檢查關掉，設定改回備份」就好。</p></section>
+<p class="note">代價：被擋時重寫會多花額度，偶爾擋錯（例如英文歌詞），中途短句和太短的英文會漏。</p>
+<section class="tool"><span class="tag">提示詞</span><p class="note">給 Claude 看的，不用看懂，整段複製</p>
+<div class="box"><pre id="p">幫我裝「講中文檢查」：你每次回完，檢查最後一則回覆；有整句英文就退回，叫你整則改用繁體中文重寫。
+
+1. 先確認能跑 Python，不能就說缺什麼，先別改設定。
+2. 程式放 ~/.claude/hooks/speak-chinese/check.py，掛進 ~/.claude/settings.json 的 hooks.Stop，指令用第 1 步跑得動的 Python 名稱加完整路徑。改前把 settings.json 備份在同資料夾；只新增這支，別的都留著；設定裡已有 speak-chinese 就不重複裝；設定檔讀不出來就停下問我。
+3. 只看 Stop hook 收到的 last_assistant_message；沒有這欄，才從 transcript_path 往回找你最後寫的文字（跳過工具結果，碰到我上一句話就停）。
+4. 先拿掉不算的：程式碼區塊、`行內程式碼`、網址、檔案路徑、「」和同一行成對 &quot;&quot; 裡的原文。剩下的逐行算。
+5. 算英文句：一行裡連續 6 個以上英文單字，或整行沒有中文字、有 4 個以上英文單字；兩種都要有至少 2 個全小寫的單字（大寫開頭的字不算進這 2 個，但整句照算）。
+6. 有就回 {&quot;decision&quot;:&quot;block&quot;,&quot;reason&quot;:&quot;…&quot;}，reason 用中文寫抓到哪句、請整則改繁體中文重寫。
+7. stop_hook_active 是 true 就放行；程式出錯也放行（結束碼 0）。
+8. 掛好後，用設定裡那行指令原樣跑 3 個該擋、3 個不該擋的假例子。最後告訴我：它看什麼、備份在哪、怎麼關（刪 settings.json 哪段），提醒我重開。</pre><button class="copy" onclick="cp(this)">複製整段</button></div></section>
+<section class="cta"><p>安裝卡住了？回 IG 私訊，或加 LINE 問我都可以。</p><a class="btn" href="https://line.me/R/ti/p/@sam.reels.tw">加 LINE@ 問 Sam</a></section>
+<p class="foot">Sam在嗎｜幫老闆解決社群行銷、線上獲客</p>
+</div><script>
+function cp(b){const t=document.getElementById('p').innerText;
+const show=(ok)=>{document.querySelectorAll('.copy').forEach(x=>{x.textContent=ok?'已複製':'複製失敗，請手動選取整段';x.classList.toggle('ok',ok);x.classList.toggle('bad',!ok)});setTimeout(()=>document.querySelectorAll('.copy').forEach(x=>{x.textContent='複製整段';x.classList.remove('ok','bad')}),2200)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(()=>show(true)).catch(()=>show(fb(t)))}else show(fb(t))}
+function fb(t){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){ok=false}a.remove();return ok}
+</script></body></html>
