@@ -1,0 +1,12377 @@
+[
+ {
+  "id": "ts-richart",
+  "bank": "台新",
+  "name": "Richart 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "御璽商務卡",
+   "鈦金商務卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金商務卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-zhuofu",
+  "bank": "台新",
+  "name": "卓富無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-huanqiu",
+  "bank": "台新",
+  "name": "環球無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-caifu",
+  "bank": "台新",
+  "name": "財富無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-zunjue",
+  "bank": "台新",
+  "name": "尊爵世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-business",
+  "bank": "台新",
+  "name": "台新商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "御璽商務卡",
+   "鈦金商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金商務卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-cathay",
+  "bank": "台新",
+  "name": "國泰航空聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "翱翔鈦金卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "翱翔鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-benz",
+  "bank": "台新",
+  "name": "Mercedes-Benz 卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-everrich",
+  "bank": "台新",
+  "name": "昇恆昌聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-skm",
+  "bank": "台新",
+  "name": "新光三越聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "世界卡",
+   "御璽卡",
+   "鈦金卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-jkopay",
+  "bank": "台新",
+  "name": "街口聯名卡",
+  "networks": [
+   "JCB",
+   "Mastercard"
+  ],
+  "tiers": [
+   "晶緻卡",
+   "鈦金商務卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金商務卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-pxmart",
+  "bank": "台新",
+  "name": "大全聯信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "鈦金卡",
+   "晶緻卡",
+   "白金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-woojii",
+  "bank": "台新",
+  "name": "Woojii 卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界商務卡",
+   "鈦金商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金商務卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-dual",
+  "bank": "台新",
+  "name": "雙幣卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-rose",
+  "bank": "台新",
+  "name": "玫瑰卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-sun",
+  "bank": "台新",
+  "name": "太陽卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-friday",
+  "bank": "台新",
+  "name": "遠傳 friDay 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-gogoro",
+  "bank": "台新",
+  "name": "Gogoro Rewards 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-tsann",
+  "bank": "台新",
+  "name": "燦坤聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-miramar",
+  "bank": "台新",
+  "name": "美麗華聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-eda",
+  "bank": "台新",
+  "name": "義大世界聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ts-dog",
+  "bank": "台新",
+  "name": "遛狗卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-j",
+  "bank": "富邦",
+  "name": "富邦 J 卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-costco",
+  "bank": "富邦",
+  "name": "Costco 聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦商卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦商卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-momo",
+  "bank": "富邦",
+  "name": "momo 卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-op",
+  "bank": "富邦",
+  "name": "Open Possible 聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-brave",
+  "bank": "富邦",
+  "name": "悍將勇士聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-imperial",
+  "bank": "富邦",
+  "name": "尊御世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-infinite",
+  "bank": "富邦",
+  "name": "富邦無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-world",
+  "bank": "富邦",
+  "name": "富邦世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-diamond",
+  "bank": "富邦",
+  "name": "鑽保卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-digital",
+  "bank": "富邦",
+  "name": "數位生活卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-amiles",
+  "bank": "富邦",
+  "name": "a miles 航空卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-amoney",
+  "bank": "富邦",
+  "name": "A money 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-howard",
+  "bank": "富邦",
+  "name": "福華聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-titanium",
+  "bank": "富邦",
+  "name": "富邦鈦金卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-business",
+  "bank": "富邦",
+  "name": "富邦商務卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-lifestyle",
+  "bank": "富邦",
+  "name": "富利生活卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-dutyfree",
+  "bank": "富邦",
+  "name": "采盟聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-fortune",
+  "bank": "富邦",
+  "name": "財神卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-guardians",
+  "bank": "富邦",
+  "name": "悍將悠遊聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-taimall",
+  "bank": "富邦",
+  "name": "台茂聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-twm",
+  "bank": "富邦",
+  "name": "台灣大哥大悠遊聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fb-taipei",
+  "bank": "富邦",
+  "name": "台北市政府認同卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-cube",
+  "bank": "國泰世華",
+  "name": "CUBE 信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-shopee",
+  "bank": "國泰世華",
+  "name": "蝦皮購物聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-eva",
+  "bank": "國泰世華",
+  "name": "長榮航空聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "極致無限卡",
+   "無限卡",
+   "極致御璽卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "極致無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "極致御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-asiamiles",
+  "bank": "國泰世華",
+  "name": "亞洲萬里通聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦商卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦商卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-icash",
+  "bank": "國泰世華",
+  "name": "icash 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-world",
+  "bank": "國泰世華",
+  "name": "世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-cashback",
+  "bank": "國泰世華",
+  "name": "現金回饋御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-fpg",
+  "bank": "國泰世華",
+  "name": "台塑聯名卡",
+  "networks": [
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "鈦商卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦商卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "ca-business",
+  "bank": "國泰世華",
+  "name": "商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-linepay",
+  "bank": "中國信託",
+  "name": "LINE Pay 卡",
+  "networks": [
+   "Visa",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-uniopen",
+  "bank": "中國信託",
+  "name": "uniopen 聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-agoda",
+  "bank": "中國信託",
+  "name": "Agoda 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-ana",
+  "bank": "中國信託",
+  "name": "ANA 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-china",
+  "bank": "中國信託",
+  "name": "中華航空聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-panda",
+  "bank": "中國信託",
+  "name": "foodpanda 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-dingji",
+  "bank": "中國信託",
+  "name": "鼎極卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "世界卡",
+   "極緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-cpc",
+  "bank": "中國信託",
+  "name": "中油聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-hotai",
+  "bank": "中國信託",
+  "name": "和泰聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-cht",
+  "bank": "中國信託",
+  "name": "中華電信聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-marriott",
+  "bank": "中國信託",
+  "name": "萬豪旅享家聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-allme",
+  "bank": "中國信託",
+  "name": "ALL ME 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-sogo",
+  "bank": "中國信託",
+  "name": "遠東 SOGO 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-greater",
+  "bank": "中國信託",
+  "name": "大中華攜手飛聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-brothers",
+  "bank": "中國信託",
+  "name": "中信兄弟聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-lalaport",
+  "bank": "中國信託",
+  "name": "LaLaport 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-showtime",
+  "bank": "中國信託",
+  "name": "秀泰聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-101",
+  "bank": "中國信託",
+  "name": "台北101 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-globalmall",
+  "bank": "中國信託",
+  "name": "Global Mall 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-nanfang",
+  "bank": "中國信託",
+  "name": "南紡購物中心聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-takashimaya",
+  "bank": "中國信託",
+  "name": "大葉高島屋聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-hanshin",
+  "bank": "中國信託",
+  "name": "漢神聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-travel",
+  "bank": "中國信託",
+  "name": "商旅鈦金卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-business",
+  "bank": "中國信託",
+  "name": "中信商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "ct-other",
+  "bank": "中國信託",
+  "name": "其他中信信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-happy",
+  "bank": "遠東",
+  "name": "遠東快樂信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-infinite",
+  "bank": "遠東",
+  "name": "快樂無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-worldbiz",
+  "bank": "遠東",
+  "name": "快樂世界商務卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界商務卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-cardinfinite",
+  "bank": "遠東",
+  "name": "頂級快樂卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-hgtop",
+  "bank": "遠東",
+  "name": "HAPPY GO 頂級卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-nctop",
+  "bank": "遠東",
+  "name": "New Century 頂級卡",
+  "networks": [
+   "Mastercard",
+   "Visa"
+  ],
+  "tiers": [
+   "世界卡",
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-nc",
+  "bank": "遠東",
+  "name": "New Century 信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-yaplus",
+  "bank": "遠東",
+  "name": "樂家+卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-drive",
+  "bank": "遠東",
+  "name": "樂行卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-moi",
+  "bank": "遠東",
+  "name": "C'est Moi 我的卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-travelj",
+  "bank": "遠東",
+  "name": "C'est Moi 旅遊悠遊卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "晶緻卡",
+   "白金卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-etag",
+  "bank": "遠東",
+  "name": "eTag 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-business",
+  "bank": "遠東",
+  "name": "頂極商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "fe-bankee",
+  "bank": "遠東",
+  "name": "Bankee 信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-dawho",
+  "bank": "永豐",
+  "name": "DAWHO 現金回饋信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-green",
+  "bank": "永豐",
+  "name": "現金回饋 Green 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-bibei",
+  "bank": "永豐",
+  "name": "幣倍卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-baobei",
+  "bank": "永豐",
+  "name": "保倍卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-jcb",
+  "bank": "永豐",
+  "name": "永豐現金回饋 JCB 卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-daway",
+  "bank": "永豐",
+  "name": "DAWAY 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-line",
+  "bank": "永豐",
+  "name": "LINE POINTS 回饋神卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-sport",
+  "bank": "永豐",
+  "name": "永豐 SPORT 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-dream",
+  "bank": "永豐",
+  "name": "夢行卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-wealth",
+  "bank": "永豐",
+  "name": "永豐財富無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-world",
+  "bank": "永豐",
+  "name": "永豐世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-yongchuan",
+  "bank": "永豐",
+  "name": "永傳世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-yongfu",
+  "bank": "永豐",
+  "name": "永富世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-sea",
+  "bank": "永豐",
+  "name": "SEA 鈦金商務悠遊卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金商務卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-cash",
+  "bank": "永豐",
+  "name": "永豐現金回饋卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-tai",
+  "bank": "永豐",
+  "name": "鈦豐卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-mitsui",
+  "bank": "永豐",
+  "name": "MITSUI OUTLET PARK 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-55688",
+  "bank": "永豐",
+  "name": "永豐 55688 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-miramar",
+  "bank": "永豐",
+  "name": "永豐美麗華卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-shop",
+  "bank": "永豐",
+  "name": "美安聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-etmall",
+  "bank": "永豐",
+  "name": "東森網連通聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-melaleuca",
+  "bank": "永豐",
+  "name": "美樂家生活卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "sp-other",
+  "bank": "永豐",
+  "name": "其他永豐信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-one",
+  "bank": "兆豐",
+  "name": "Mega One 卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-bt21",
+  "bank": "兆豐",
+  "name": "宇宙明星 BT21 信用卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-infinite",
+  "bank": "兆豐",
+  "name": "兆豐無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-world",
+  "bank": "兆豐",
+  "name": "兆豐世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-lido",
+  "bank": "兆豐",
+  "name": "利多御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-emiao",
+  "bank": "兆豐",
+  "name": "e秒刷卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-happy",
+  "bank": "兆豐",
+  "name": "e秒 Happy 卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-dual",
+  "bank": "兆豐",
+  "name": "雙幣鈦金商旅卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-gogoro",
+  "bank": "兆豐",
+  "name": "Gogoro 聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-lions",
+  "bank": "兆豐",
+  "name": "統一7-ELEVEN獅聯名卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "極緻卡",
+   "晶緻卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-haiyue",
+  "bank": "兆豐",
+  "name": "海悅國際聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-next",
+  "bank": "兆豐",
+  "name": "將來銀行聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-ctci",
+  "bank": "兆豐",
+  "name": "中鼎集團認同卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-temple",
+  "bank": "兆豐",
+  "name": "威天宮認同卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-meifu",
+  "bank": "兆豐",
+  "name": "美福聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-opay",
+  "bank": "兆豐",
+  "name": "歐付寶悠遊聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-avon",
+  "bank": "兆豐",
+  "name": "雅芳御璽悠遊聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-easy",
+  "bank": "兆豐",
+  "name": "兆豐悠遊聯名卡",
+  "networks": [
+   "Visa",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-sigma",
+  "bank": "兆豐",
+  "name": "中興保全聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-business",
+  "bank": "兆豐",
+  "name": "兆豐公司商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "mg-other",
+  "bank": "兆豐",
+  "name": "其他兆豐信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-hanlai",
+  "bank": "合庫",
+  "name": "漢來美食聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-lohas",
+  "bank": "合庫",
+  "name": "樂活卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-ienjoy",
+  "bank": "合庫",
+  "name": "i享樂生活卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-kanahei",
+  "bank": "合庫",
+  "name": "卡娜赫拉的小動物悠遊聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-diamond",
+  "bank": "合庫",
+  "name": "無限金鑽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-aijia",
+  "bank": "合庫",
+  "name": "愛家卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-business",
+  "bank": "合庫",
+  "name": "合庫商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "tc-other",
+  "bank": "合庫",
+  "name": "其他合庫信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-zhifu",
+  "bank": "元大",
+  "name": "鑽金智富卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-black",
+  "bank": "元大",
+  "name": "分享黑啤卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-zuanjin",
+  "bank": "元大",
+  "name": "鑽金卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-kitty",
+  "bank": "元大",
+  "name": "Hello Kitty 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-icash",
+  "bank": "元大",
+  "name": "icash 愛現卡",
+  "networks": [
+   "JCB",
+   "Mastercard"
+  ],
+  "tiers": [
+   "晶緻卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-lexiang",
+  "bank": "元大",
+  "name": "樂享卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-ipass",
+  "bank": "元大",
+  "name": "愛PASS 卡",
+  "networks": [
+   "JCB",
+   "Mastercard"
+  ],
+  "tiers": [
+   "晶緻卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-infinite",
+  "bank": "元大",
+  "name": "元大富貴無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-jcb",
+  "bank": "元大",
+  "name": "元大晶緻卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-life",
+  "bank": "元大",
+  "name": "元大 Life 卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-ichiban",
+  "bank": "元大",
+  "name": "一番卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-mazda",
+  "bank": "元大",
+  "name": "MAZDA 天空卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-tour",
+  "bank": "元大",
+  "name": "All New Visa 樂遊卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-securities",
+  "bank": "元大",
+  "name": "元大證券聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "yt-other",
+  "bank": "元大",
+  "name": "其他元大信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-panda",
+  "bank": "樂天",
+  "name": "樂天 Panda J 卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "極緻卡",
+   "晶緻卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-tiger",
+  "bank": "樂天",
+  "name": "樂虎卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-lexiang",
+  "bank": "樂天",
+  "name": "樂天樂翔卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-monkeys",
+  "bank": "樂天",
+  "name": "樂天桃猿卡",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "JCB"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "御璽卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-rose",
+  "bank": "樂天",
+  "name": "樂天玫瑰金卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "rk-other",
+  "bank": "樂天",
+  "name": "其他樂天信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-eslite",
+  "bank": "凱基",
+  "name": "誠品聯名卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-coin",
+  "bank": "凱基",
+  "name": "幣享卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-infinite",
+  "bank": "凱基",
+  "name": "凱基無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-miles",
+  "bank": "凱基",
+  "name": "雙幣哩程卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-buy",
+  "bank": "凱基",
+  "name": "魔BUY卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-life",
+  "bank": "凱基",
+  "name": "凱基人壽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-tintin",
+  "bank": "凱基",
+  "name": "丁丁聯名卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡",
+   "金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-cash",
+  "bank": "凱基",
+  "name": "現金回饋卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-fun",
+  "bank": "凱基",
+  "name": "魔FUN悠遊御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-moli",
+  "bank": "凱基",
+  "name": "魔利悠遊御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-easy",
+  "bank": "凱基",
+  "name": "悠遊聯名白金卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "kg-other",
+  "bank": "凱基",
+  "name": "其他凱基信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-premier",
+  "bank": "滙豐",
+  "name": "卓越理財信用卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-travel-inf",
+  "bank": "滙豐",
+  "name": "旅人無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-travel-sig",
+  "bank": "滙豐",
+  "name": "旅人御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-travel-light",
+  "bank": "滙豐",
+  "name": "旅人輕旅卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-live",
+  "bank": "滙豐",
+  "name": "Live+ 現金回饋卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-huizuan",
+  "bank": "滙豐",
+  "name": "滙豐匯鑽卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-cash",
+  "bank": "滙豐",
+  "name": "現金回饋御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "hs-other",
+  "bank": "滙豐",
+  "name": "其他滙豐信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-eco",
+  "bank": "星展",
+  "name": "星展 eco 永續卡",
+  "networks": [
+   "Mastercard",
+   "Visa"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "db-ecow",
+  "bank": "星展",
+  "name": "星展 eco 永續世界商務卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界商務卡"
+   }
+  ]
+ },
+ {
+  "id": "db-everyday",
+  "bank": "星展",
+  "name": "星展 everyday 卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "御璽卡",
+   "白金卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "db-flybiz",
+  "bank": "星展",
+  "name": "星展飛行世界商務卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界商務卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界商務卡"
+   }
+  ]
+ },
+ {
+  "id": "db-flyelite",
+  "bank": "星展",
+  "name": "星展飛行世界之極卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界之極卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界之極卡"
+   }
+  ]
+ },
+ {
+  "id": "db-flyti",
+  "bank": "星展",
+  "name": "星展飛行鈦金卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "db-jiyao",
+  "bank": "星展",
+  "name": "星展極耀無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "db-jingyao",
+  "bank": "星展",
+  "name": "星展晶耀無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "db-fengsheng",
+  "bank": "星展",
+  "name": "星展豐盛卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "db-xiangle",
+  "bank": "星展",
+  "name": "星展饗樂生活卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-pchome",
+  "bank": "星展",
+  "name": "星展 PChome Prime 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-hg",
+  "bank": "星展",
+  "name": "星展 HAPPY GO 聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-aov",
+  "bank": "星展",
+  "name": "星展傳說對決聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-pass",
+  "bank": "星展",
+  "name": "星展一卡通聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "db-xuanjing",
+  "bank": "星展",
+  "name": "星展炫晶卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務御璽卡",
+   "御璽卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "db-other",
+  "bank": "星展",
+  "name": "其他星展信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-infinite",
+  "bank": "彰銀",
+  "name": "彰銀 Visa 無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-world",
+  "bank": "彰銀",
+  "name": "彰銀 Mastercard 世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-fun",
+  "bank": "彰銀",
+  "name": "商旅御璽 Fun 心卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-mylo",
+  "bank": "彰銀",
+  "name": "My 樂現金回饋卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-easy",
+  "bank": "彰銀",
+  "name": "彰銀悠遊聯名卡",
+  "networks": [
+   "JCB",
+   "Visa"
+  ],
+  "tiers": [
+   "極緻卡",
+   "晶緻卡",
+   "普卡",
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-ipass",
+  "bank": "彰銀",
+  "name": "彰銀一卡通聯名卡",
+  "networks": [
+   "Visa",
+   "JCB"
+  ],
+  "tiers": [
+   "御璽卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-mackay",
+  "bank": "彰銀",
+  "name": "馬偕認同卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-business",
+  "bank": "彰銀",
+  "name": "彰銀商務卡",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tiers": [
+   "商務卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "商務卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "商務卡"
+   }
+  ]
+ },
+ {
+  "id": "cb-other",
+  "bank": "彰銀",
+  "name": "其他彰銀信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-infinite",
+  "bank": "聯邦",
+  "name": "聯邦無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-dali-inf",
+  "bank": "聯邦",
+  "name": "大立無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-zf",
+  "bank": "聯邦",
+  "name": "臻富金鑽無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-mworld",
+  "bank": "聯邦",
+  "name": "聯邦M世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-breeze-hz",
+  "bank": "聯邦",
+  "name": "微風黑鑽無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-breeze-jz",
+  "bank": "聯邦",
+  "name": "微風晶鑽無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-breeze-inf",
+  "bank": "聯邦",
+  "name": "微風無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-world",
+  "bank": "聯邦",
+  "name": "聯邦世界卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-lc-inf",
+  "bank": "聯邦",
+  "name": "理財型無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-agri-inf",
+  "bank": "聯邦",
+  "name": "農金無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-zz",
+  "bank": "聯邦",
+  "name": "珍鑽無限卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "無限卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-laidian",
+  "bank": "聯邦",
+  "name": "聯邦賴點卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-travel",
+  "bank": "聯邦",
+  "name": "聯邦旅遊卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-bonus",
+  "bank": "聯邦",
+  "name": "聯邦紅利卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-classic",
+  "bank": "聯邦",
+  "name": "聯邦經典御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-f1",
+  "bank": "聯邦",
+  "name": "F1加油卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-jiho",
+  "bank": "聯邦",
+  "name": "聯邦吉鶴卡",
+  "networks": [
+   "JCB"
+  ],
+  "tiers": [
+   "極緻卡",
+   "晶緻卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-mcard",
+  "bank": "聯邦",
+  "name": "聯邦Ｍ卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "世界卡",
+   "鈦金卡",
+   "白金卡",
+   "金卡",
+   "普卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-green",
+  "bank": "聯邦",
+  "name": "聯邦綠卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-lc-pt",
+  "bank": "聯邦",
+  "name": "理財型白金卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-omamori",
+  "bank": "聯邦",
+  "name": "幸福御守卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-gov",
+  "bank": "聯邦",
+  "name": "國民旅遊卡(一般民眾)",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-lohas-v",
+  "bank": "聯邦",
+  "name": "樂活御璽卡",
+  "networks": [
+   "Visa"
+  ],
+  "tiers": [
+   "御璽卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-lohas-m",
+  "bank": "聯邦",
+  "name": "樂活鈦金卡",
+  "networks": [
+   "Mastercard"
+  ],
+  "tiers": [
+   "鈦金卡"
+  ],
+  "options": [
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-breeze",
+  "bank": "聯邦",
+  "name": "微風聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-dali",
+  "bank": "聯邦",
+  "name": "大立百貨聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-tiger",
+  "bank": "聯邦",
+  "name": "Tiger City聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-npc",
+  "bank": "聯邦",
+  "name": "全國加油聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-maicoin",
+  "bank": "聯邦",
+  "name": "聯邦MaiCoin聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-linebank",
+  "bank": "聯邦",
+  "name": "LINE Bank聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-agri",
+  "bank": "聯邦",
+  "name": "農金聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-amway",
+  "bank": "聯邦",
+  "name": "安麗精英聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-dale",
+  "bank": "聯邦",
+  "name": "大樂聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-caesar",
+  "bank": "聯邦",
+  "name": "凱撒飯店聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-sunfar",
+  "bank": "聯邦",
+  "name": "順發聯名卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-taoyuan",
+  "bank": "聯邦",
+  "name": "桃園市市民卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
+  "id": "ub-other",
+  "bank": "聯邦",
+  "name": "其他聯邦信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ }
+]
