@@ -10,6 +10,7 @@
   ],
   "tiers": [
    "御璽商務卡",
+   "世界商務卡",
    "鈦金商務卡",
    "晶緻卡"
   ],
@@ -20,12 +21,26 @@
    },
    {
     "net": "Mastercard",
+    "tier": "世界商務卡"
+   },
+   {
+    "net": "Mastercard",
     "tier": "鈦金商務卡"
    },
    {
     "net": "JCB",
     "tier": "晶緻卡"
    }
+  ],
+  "aka": [
+   "玫瑰卡",
+   "太陽卡",
+   "玫瑰Giving卡",
+   "@GoGo卡",
+   "FlyGo卡",
+   "大買家聯名卡",
+   "Woojii 卡",
+   "三商美邦聯名卡"
   ]
  },
  {
@@ -306,197 +321,9 @@
   ]
  },
  {
-  "id": "ts-woojii",
-  "bank": "台新",
-  "name": "Woojii 卡",
-  "networks": [
-   "Mastercard"
-  ],
-  "tiers": [
-   "世界商務卡",
-   "鈦金商務卡"
-  ],
-  "options": [
-   {
-    "net": "Mastercard",
-    "tier": "世界商務卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "鈦金商務卡"
-   }
-  ]
- },
- {
   "id": "ts-dual",
   "bank": "台新",
   "name": "雙幣卡",
-  "networks": [
-   "Visa",
-   "Mastercard",
-   "JCB"
-  ],
-  "tiers": [
-   "無限卡",
-   "御璽卡",
-   "白金卡",
-   "金卡",
-   "普卡",
-   "世界卡",
-   "鈦金卡",
-   "極緻卡",
-   "晶緻卡"
-  ],
-  "options": [
-   {
-    "net": "Visa",
-    "tier": "無限卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "御璽卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "普卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "世界卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "鈦金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "普卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "極緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "晶緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "白金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "普卡"
-   }
-  ]
- },
- {
-  "id": "ts-rose",
-  "bank": "台新",
-  "name": "玫瑰卡",
-  "networks": [
-   "Visa",
-   "Mastercard",
-   "JCB"
-  ],
-  "tiers": [
-   "無限卡",
-   "御璽卡",
-   "白金卡",
-   "金卡",
-   "普卡",
-   "世界卡",
-   "鈦金卡",
-   "極緻卡",
-   "晶緻卡"
-  ],
-  "options": [
-   {
-    "net": "Visa",
-    "tier": "無限卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "御璽卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "普卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "世界卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "鈦金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "普卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "極緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "晶緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "白金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "普卡"
-   }
-  ]
- },
- {
-  "id": "ts-sun",
-  "bank": "台新",
-  "name": "太陽卡",
   "networks": [
    "Visa",
    "Mastercard",
@@ -1075,6 +902,89 @@
   ]
  },
  {
+  "id": "ts-other",
+  "bank": "台新",
+  "name": "其他台新信用卡",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "JCB"
+  ],
+  "tiers": [
+   "無限卡",
+   "御璽卡",
+   "白金卡",
+   "金卡",
+   "普卡",
+   "世界卡",
+   "鈦金卡",
+   "極緻卡",
+   "晶緻卡"
+  ],
+  "options": [
+   {
+    "net": "Visa",
+    "tier": "無限卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "御璽卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "金卡"
+   },
+   {
+    "net": "Visa",
+    "tier": "普卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "世界卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "鈦金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "白金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "金卡"
+   },
+   {
+    "net": "Mastercard",
+    "tier": "普卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "極緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "晶緻卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "白金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "金卡"
+   },
+   {
+    "net": "JCB",
+    "tier": "普卡"
+   }
+  ]
+ },
+ {
   "id": "fb-j",
   "bank": "富邦",
   "name": "富邦 J 卡",
@@ -1167,6 +1077,9 @@
     "net": "Mastercard",
     "tier": "鈦金卡"
    }
+  ],
+  "aka": [
+   "悍將悠遊聯名卡"
   ]
  },
  {
@@ -1201,7 +1114,8 @@
     "net": "Visa",
     "tier": "無限卡"
    }
-  ]
+  ],
+  "stop": "2026-01-01"
  },
  {
   "id": "fb-world",
@@ -1218,7 +1132,8 @@
     "net": "Mastercard",
     "tier": "世界卡"
    }
-  ]
+  ],
+  "stop": "2026-01-01"
  },
  {
   "id": "fb-diamond",
@@ -1323,7 +1238,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "2025-01-01"
  },
  {
   "id": "fb-amiles",
@@ -1406,7 +1322,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "fb-amoney",
@@ -1489,7 +1406,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "fb-howard",
@@ -1538,7 +1456,8 @@
     "net": "Mastercard",
     "tier": "鈦金卡"
    }
-  ]
+  ],
+  "stop": "2025-04-01"
  },
  {
   "id": "fb-business",
@@ -1555,7 +1474,8 @@
     "net": "Mastercard",
     "tier": "商務卡"
    }
-  ]
+  ],
+  "stop": "2025-03-01"
  },
  {
   "id": "fb-lifestyle",
@@ -1804,90 +1724,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
- },
- {
-  "id": "fb-guardians",
-  "bank": "富邦",
-  "name": "悍將悠遊聯名卡",
-  "networks": [
-   "Visa",
-   "Mastercard",
-   "JCB"
   ],
-  "tiers": [
-   "無限卡",
-   "御璽卡",
-   "白金卡",
-   "金卡",
-   "普卡",
-   "世界卡",
-   "鈦金卡",
-   "極緻卡",
-   "晶緻卡"
-  ],
-  "options": [
-   {
-    "net": "Visa",
-    "tier": "無限卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "御璽卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "普卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "世界卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "鈦金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "普卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "極緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "晶緻卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "白金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "金卡"
-   },
-   {
-    "net": "JCB",
-    "tier": "普卡"
-   }
-  ]
+  "stop": "2025-02-01"
  },
  {
   "id": "fb-taimall",
@@ -2129,6 +1967,15 @@
     "net": "JCB",
     "tier": "晶緻卡"
    }
+  ],
+  "aka": [
+   "KOKO 卡",
+   "KOKO icash 聯名卡",
+   "KOKO 悠遊聯名卡",
+   "國泰人壽聯名卡",
+   "享購鈦金卡",
+   "尊榮御璽卡",
+   "鈦金商務卡"
   ]
  },
  {
@@ -2288,7 +2135,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ca-world",
@@ -2345,7 +2193,8 @@
     "net": "JCB",
     "tier": "晶緻卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ca-business",
@@ -5217,7 +5066,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "2027-01-01"
  },
  {
   "id": "sp-dream",
@@ -5300,7 +5150,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "2027-01-01"
  },
  {
   "id": "sp-wealth",
@@ -5317,7 +5168,8 @@
     "net": "Visa",
     "tier": "無限卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "sp-world",
@@ -5334,7 +5186,8 @@
     "net": "Mastercard",
     "tier": "世界卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "sp-yongchuan",
@@ -5468,7 +5321,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "2026-07-01"
  },
  {
   "id": "sp-tai",
@@ -5485,7 +5339,8 @@
     "net": "Mastercard",
     "tier": "鈦金卡"
    }
-  ]
+  ],
+  "stop": "2026-07-01"
  },
  {
   "id": "sp-mitsui",
@@ -7853,7 +7708,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "yt-mazda",
@@ -8383,62 +8239,16 @@
   "bank": "樂天",
   "name": "樂天玫瑰金卡",
   "networks": [
-   "Visa",
-   "Mastercard",
    "JCB"
   ],
   "tiers": [
-   "無限卡",
-   "御璽卡",
+   "極緻卡",
+   "晶緻卡",
    "白金卡",
    "金卡",
-   "普卡",
-   "世界卡",
-   "鈦金卡",
-   "極緻卡",
-   "晶緻卡"
+   "普卡"
   ],
   "options": [
-   {
-    "net": "Visa",
-    "tier": "無限卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "御璽卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "金卡"
-   },
-   {
-    "net": "Visa",
-    "tier": "普卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "世界卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "鈦金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "白金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "金卡"
-   },
-   {
-    "net": "Mastercard",
-    "tier": "普卡"
-   },
    {
     "net": "JCB",
     "tier": "極緻卡"
@@ -8459,7 +8269,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "rk-other",
@@ -8980,7 +8791,8 @@
     "net": "Mastercard",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "2026-01-01"
  },
  {
   "id": "kg-other",
@@ -9416,7 +9228,8 @@
     "net": "Mastercard",
     "tier": "世界商務卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "db-everyday",
@@ -9551,7 +9364,8 @@
     "net": "Visa",
     "tier": "御璽卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "db-xiangle",
@@ -10504,7 +10318,8 @@
     "net": "Visa",
     "tier": "無限卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-laidian",
@@ -10670,7 +10485,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-bonus",
@@ -10753,7 +10569,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-classic",
@@ -10770,7 +10587,8 @@
     "net": "Visa",
     "tier": "御璽卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-f1",
@@ -10853,7 +10671,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-jiho",
@@ -11276,7 +11095,8 @@
     "net": "Visa",
     "tier": "御璽卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-lohas-m",
@@ -11293,7 +11113,8 @@
     "net": "Mastercard",
     "tier": "鈦金卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-breeze",
@@ -11464,7 +11285,7 @@
  {
   "id": "ub-tiger",
   "bank": "聯邦",
-  "name": "Tiger City聯名卡",
+  "name": "Tiger City 悠遊聯名卡",
   "networks": [
    "Visa",
    "Mastercard",
@@ -12289,7 +12110,8 @@
     "net": "JCB",
     "tier": "普卡"
    }
-  ]
+  ],
+  "stop": "1"
  },
  {
   "id": "ub-other",

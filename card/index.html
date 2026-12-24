@@ -1180,7 +1180,7 @@ var Core = (function(){
         networks = uniq(options.map(function(o){ return o.net; }).filter(Boolean));
         tiers = uniq(options.map(function(o){ return o.tier; }).filter(Boolean));
       }
-      out.push({ id: id, bank: str(x.bank).trim(), name: str(x.name).trim(), networks: networks, tiers: tiers, options: options.length ? options : null });
+      out.push({ id: id, bank: str(x.bank).trim(), name: str(x.name).trim(), networks: networks, tiers: tiers, options: options.length ? options : null, stop: str(x.stop).trim(), aka: arr(x.aka).map(function(v){ return str(v).trim(); }).filter(Boolean) });
     });
     return out;
   }
@@ -1473,6 +1473,8 @@ var K = (function(){
     return b;
   }
   var cards = Core.cleanCards(CARDS);
+  cards.forEach(function(c){ var d = c.stop && Core.dnum(c.stop); c.old = !!c.stop && (d == null || d <= today); });
+  cards = [0, 1, 2].reduce(function(a, k){ return a.concat(cards.filter(function(c){ return (/-other$/.test(c.id) ? 2 : c.old ? 1 : 0) === k; })); }, []);
   var items = Core.prepare(Core.cleanOffers(OFFERS).offers, today);
   items.forEach(function(it){ it.life = lifeById[it.o.id] || ''; if (it.life === '旅' && /[—–][^—–]*餐廳/.test(str(it.o.title))) it.life = '食'; it.big = readKind(pctKind(bigOfOffer(it.o), it.o), it.o); it.day = dayRate(it); if (it.day) it.big = it.day.now; });
   function pctKind(b, o){
@@ -2097,7 +2099,7 @@ var K = (function(){
         cards.filter(function(c){ return c.bank === st.bank; }).forEach(function(c){
           var have = my.filter(function(x){ return x.cardId === c.id; }).length;
           var face = cardFace({ cardId: c.id, bank: c.bank, name: c.name, tier: c.tiers.every(function(t){ return /無限|世界|極緻|極致/.test(t); }) ? c.tiers[0] || '' : '' }, { mini: true });
-          add(list, opt([face, h('b', { text: c.name }), have ? h('span', { text: '已有 ' + have + ' 張' }) : null], function(){ pickCard(c, face); }));
+          add(list, opt([face, h('b', { text: c.name }), have ? h('span', { text: '已有 ' + have + ' 張' }) : c.old ? h('span', { text: '已停辦' }) : null], function(){ pickCard(c, face); }));
         });
       } else if (st.net == null){
         list.classList.add('af-plain');
@@ -2934,12 +2936,14 @@ function addView(){
     bar.hidden = !step0 && !t;
     res.hidden = !t; flow.el.hidden = !!t;
     if (!t) return;
-    var hits = K.cards.filter(function(c){ return Core.norm(c.name + c.bank).indexOf(t) !== -1 || Core.norm(c.bank + c.name).indexOf(t) !== -1; }).slice(0, 40);
+    var was = function(c){ return c.aka.filter(function(n){ return Core.norm(n + c.bank).indexOf(t) !== -1 || Core.norm(c.bank + n).indexOf(t) !== -1; })[0]; };
+    var byName = function(c){ return Core.norm(c.name + c.bank).indexOf(t) !== -1 || Core.norm(c.bank + c.name).indexOf(t) !== -1; };
+    var hits = K.cards.filter(function(c){ return byName(c) || was(c); }).slice(0, 40);
     clear(res);
     if (!hits.length) add(res, h('p', { text: '找不到「' + inp.value.trim() + '」' }));
     hits.forEach(function(c){
       var have = K.my.filter(function(x){ return x.cardId === c.id; }).length;
-      add(res, h('button', { class: 'af-opt', type: 'button', on: { click: function(){ via(c); } } }, K.cardFace({ cardId: c.id, bank: c.bank, name: c.name, tier: '' }, { mini: true }), h('b', { text: c.name }), h('span', { text: have ? '已有 ' + have + ' 張' : c.bank })));
+      add(res, h('button', { class: 'af-opt', type: 'button', on: { click: function(){ via(c); } } }, K.cardFace({ cardId: c.id, bank: c.bank, name: c.name, tier: '' }, { mini: true }), h('b', { text: c.name }), h('span', { text: have ? '已有 ' + have + ' 張' : !byName(c) ? '原' + was(c) : c.bank + (c.old ? '・已停辦' : '') })));
     });
   }
   var reps = {};
