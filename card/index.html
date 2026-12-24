@@ -1200,7 +1200,7 @@ var Core = (function(){
         url: str(x.url), scope: scopeOf(x), scopeText: str(x.scopeText).trim(),
         venues: arr(x.venues).filter(function(v){ return v && v.name != null && str(v.name).trim(); })
           .map(function(v){ return { name: str(v.name).trim(), deal: str(v.deal).trim() }; }),
-        detail: str(x.detail).trim()
+        detail: str(x.detail).trim(), raw: !!x.raw
       });
     });
     return { updated: raw && !Array.isArray(raw) ? str(raw.updated) : '', offers: out };
@@ -1848,6 +1848,7 @@ var K = (function(){
   function saveAt(row, amt){
     var b = row.big || {}, L = limitsOf(row), D = row.it.day, n = parseFloat(str(b.num).replace(/,/g, ''));
     if (b.word || b.wordy || !(n > 0) || b.kind === '優惠價' || b.kind === '送') return null;
+    if (!row.v && row.it.o.raw) return null; // 新抓的還沒讀過條件，先不換算
     var R = condRead(row); if (R && /訂閱|新戶|新客|首購|首刷|首次|首筆|入會|指定套餐|獨享|賞月|三大比薩|大拼盤|指定菜單/.test(R.only)) return null; // 只有一次、要先入會、只有那幾個套餐才有的，不換算成每次省多少
     if (b.unit === '折' && new RegExp('(優惠|指定|夢幻)套餐[^，。；、\\d]{0,6}' + str(b.num).replace('.', '\\.') + '\\s*折|分享餐' + str(b.num).replace('.', '\\.') + '\\s*折').test(row.v ? str(row.v.deal) : str(row.it.o.title) + '\n' + str(row.it.o.summary))) return null;
     var most = b.tail === '起' || /最高|最低|最優/.test(b.qual || '') && !D || !!(R && R.only), W = weekTwo(row), k, w, deal;
