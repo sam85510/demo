@@ -5,7 +5,7 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.r
 
 /* ---------- 紀錄（只存在這支手機裡） ---------- */
 // miss[題]＝{ n: 已經寫對幾天, d: 哪天要訂正, t: 哪天寫錯 }；done[日期]＝{ y, x }；stamp[日期]＝第幾種章
-const S = { lv: '97', miss: {}, seen: {}, race: {}, done: {}, stamp: {}, snd: 1, bgm: 1, frog: 1, qn: {}, best: {} };
+const S = { lv: '97', miss: {}, seen: {}, race: {}, done: {}, stamp: {}, snd: 1, bgm: 1, frog: 1, qn: {}, best: {}, at: {}, tick: 0 };
 try { Object.assign(S, JSON.parse(localStorage.getItem('ziyin') || '{}')); } catch (_) { }
 const save = () => { try { localStorage.setItem('ziyin', JSON.stringify(S)); } catch (_) { } };
 const day = (n = 0) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -14,20 +14,28 @@ const streak = () => { let n = 0, i = day() in S.stamp ? 0 : -1; while (day(i) i
 /* ---------- 出題：寫錯的先回來，其他挑最少出現的 ---------- */
 const item = (lv, kind, [p, i, z]) => ({ p, i, z, kind, ch: p[i], key: kind + p + i, lv });
 const bank = (lv, kind) => BANK[lv][kind].map(t => item(lv, kind, t));
-function pick(kind, n, skip = new Set()) { // skip＝剛出過的，先不要再出
-  const all = bank(S.lv, kind).filter(q => !skip.has(q.key)), due = shuffle(all.filter(q => S.miss[q.key])).slice(0, Math.ceil(n * .3)), got = new Set(due.map(q => q.key));
-  const rest = all.filter(q => !got.has(q.key)).map(q => [(S.seen[q.key] || 0) + Math.random() * .9, q]).sort((a, b) => a[0] - b[0]).slice(0, n - due.length).map(x => x[1]);
-  const [first, ...more] = rest.length ? rest : due; return [first, ...shuffle([...more, ...(rest.length ? due : [])])].slice(0, n);
+const shown = q => { const m = S.miss[q.key]; return m && m.w ? { ...q, p: m.w[0], i: m.w[1] } : q; }; // 錯字本裡：寫錯時的那個詞
+function form(q) { // 這次用哪個詞考：還沒訂正＝寫錯的那個詞；其他每出一次就換一個詞
+  const m = S.miss[q.key]; if (m && !m.n) return shown(q);
+  const alt = (ALT[q.ch + q.z] || '').split(' ').filter(Boolean).map(p => [p, [...p].indexOf(q.ch)]), all = [[q.p, q.i], ...alt], old = m && m.w ? m.w[0] : ''; let k = (S.seen[q.key] || 0) % all.length; if (all[k][0] === old) k = (k + 1) % all.length;
+  return { ...q, p: all[k][0], i: all[k][1] };
+}
+const saw = q => { S.seen[q.key] = (S.seen[q.key] || 0) + 1; S.at[q.key] = ++S.tick; };
+function pick(kind, n, skip = new Set()) { // 平均出：出過最少次的先出；寫錯過的每 5 題最多夾 1 題，而且離上次至少隔 20 題。skip＝剛出過的
+  const all = bank(S.lv, kind).filter(q => !skip.has(q.key)), ago = q => S.tick - (S.at[q.key] ?? -999);
+  const old = all.filter(q => S.miss[q.key] && ago(q) >= 20).sort((a, b) => ago(b) - ago(a)).slice(0, Math.max(1, n / 5 | 0)), got = new Set(old.map(q => q.key));
+  const rest = all.filter(q => !got.has(q.key)).map(q => [(S.seen[q.key] || 0) + Math.random() * .9 + (ago(q) < 20 ? 50 : 0), q]).sort((a, b) => a[0] - b[0]).slice(0, n - old.length).map(x => x[1]);
+  const gap = Math.ceil(n / (old.length || 1)), out = shuffle(rest); old.forEach((q, i) => out.splice(Math.min(out.length, i * gap + 1 + (Math.random() * (gap - 1) | 0)), 0, q)); return out.slice(0, n).map(form);
 }
 function mark(q, ok, fixing) { // 寫錯進錯字本；要隔天再寫對一次才算過關
-  const t = day(), m = S.miss[q.key]; S.seen[q.key] = (S.seen[q.key] || 0) + 1;
-  if (!ok) S.miss[q.key] = { n: 0, d: t, t }; else if (m && m.d <= t && (fixing || m.t !== t)) { if (m.n) delete S.miss[q.key]; else Object.assign(m, { n: 1, d: day(1) }); }
+  const t = day(), m = S.miss[q.key]; saw(q);
+  if (!ok) S.miss[q.key] = { n: 0, d: t, t, w: [q.p, q.i] }; else if (m && m.d <= t && (fixing || m.t !== t)) { if (m.n) delete S.miss[q.key]; else Object.assign(m, { n: 1, d: day(1) }); }
   save();
 }
 
 /* ---------- 每天的練習：注音一局、國字一局、訂正，三件做完蓋一個章 ---------- */
 const everyQ = () => Object.keys(BANK).flatMap(lv => [...bank(lv, 'y'), ...bank(lv, 'x')]);
-const dueQ = () => { const t = day(), got = new Set(); return everyQ().filter(q => S.miss[q.key] && S.miss[q.key].d <= t && !got.has(q.key) && got.add(q.key)); };
+const dueQ = () => { const t = day(), got = new Set(); return everyQ().filter(q => S.miss[q.key] && S.miss[q.key].d <= t && !got.has(q.key) && got.add(q.key)).map(form); };
 const todo = () => { const d = S.done[day()] || {}; return [!d.y && '注音', !d.x && '國字', dueQ().length && '訂正'].filter(Boolean); };
 function checkDay(kind) { // 回傳 true＝剛剛蓋了今天的章
   const t = day(); if (kind) (S.done[t] ??= {})[kind] = 1;
@@ -48,7 +56,7 @@ function zy(s) { // 直排注音，聲調在右邊，輕聲在上面
   return `<span class="zy n${b.length + (t === '˙' ? 1 : 0)}">${t === '˙' ? '<i class="dot">˙</i>' : ''}<span>${b.map(c => `<i>${c}</i>`).join('')}</span>${t && !'˙ˉ'.includes(t) ? `<em>${t}</em>` : ''}</span>`;
 }
 const same = (a, b) => a.replace('ˉ', '') === b.replace('ˉ', '');
-const phrase = (q, typed = '', shown = false) => [...q.p].map((c, i) => i !== q.i ? `<b>${c}</b>` : q.kind === 'y' ? `<b class="t">${c}</b><span class="slot">${typed ? zy(typed) : ''}</span>` : `<b class="t hole">${shown ? c : zy(q.z)}</b>`).join('');
+const phrase = (q, typed = '', shown = false) => [...q.p].map((c, i) => i !== q.i ? q.kind === 'x' && c === q.ch && !shown ? `<b class="hole twin">${zy(q.z)}</b>` : `<b>${c}</b>` : q.kind === 'y' ? `<b class="t">${c}</b><span class="slot">${typed ? zy(typed) : ''}</span>` : `<b class="t hole">${shown ? c : zy(q.z)}</b>`).join('');
 
 /* ---------- 注音鍵盤：按聲調就送出，沒有倒退鍵 ---------- */
 function makeKeys(host, onSend, onKey) {
@@ -228,7 +236,7 @@ function sumo({ g, root, cnt, later, loop, finish, miss, ins, n, inf, start, set
     if (cpu) { P[0].lock(); const m = CHARS[q.ch].m, T = (5 + m.length * 1.25) * S.frog, wait = 3 * S.frog; let t0 = 0; loop(t => { if (lock) return false; t0 ||= t; const p = ((t - t0) / 1000 - wait) / (T - wait) * m.length; if (p > 0) P[0].put(m.slice(0, Math.ceil(p)).map((s, i) => i < Math.floor(p) ? s : s.slice(0, Math.max(1, Math.ceil(s.length * (p % 1)))))); if (p >= m.length) { done(0, true); return false; } }); }
   };
   const done = (i, ok) => {
-    if (lock || out[i]) return; const q = list[k]; if (cpu) { if (i === 1) mark(q, ok); } else if (!out[1 - i]) S.seen[q.key] = (S.seen[q.key] || 0) + 1;
+    if (lock || out[i]) return; const q = list[k]; if (cpu) { if (i === 1) mark(q, ok); } else if (!out[1 - i]) saw(q);
     if (!ok) { sfx.bad(); miss(q, P[i].pic()); out[i] = true; P[i].lock(); if (!out[1 - i]) { halves[i].querySelector('.board').classList.add('no'); note(i ? '小熊寫錯了' : '青蛙寫錯了'); if (!cpu) return; } }
     lock = true; did++; P.forEach((p, j) => { p.lock(); p.show(q.ch, j === i ? ok : !out[j]); }); halves.forEach(h => { $('.board', h).innerHTML = phrase(q, '', true); });
     const win = ok ? i : cpu ? 0 : -1; if (win >= 0) { if (win === 1 || !cpu) sfx.good(); push += win ? 1 : -1; if (cpu) { S.frog = Math.max(.45, Math.min(2.5, S.frog * (win ? .93 : 1.12))); save(); } score[win]++; F.style.setProperty('--x', push * 15 + '%'); F.classList.remove('bump'); void F.offsetWidth; F.classList.add('bump'); } else note('都寫錯了，再來');
@@ -263,7 +271,7 @@ $('#pick').append(...[['y', '寫注音', ['monster', 'race']], ['x', '寫國字'
 $('#lv').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { S.lv = b.dataset.lv; save(); home(); } });
 $('#snd').addEventListener('click', () => { S.snd = S.snd ? 0 : 1; save(); home(); sfx.good(); });
 $('#again').addEventListener('click', () => {
-  const t = day(), got = new Set(), all = everyQ().filter(q => S.miss[q.key] && !got.has(q.key) && got.add(q.key)), row = q => `<p>${phrase(q, q.z, true)}${q.kind === 'x' ? zy(q.z) : ''}</p>`, part = (h, l) => l.length ? `<h3>${h}</h3>${l.map(row).join('')}` : '';
+  const t = day(), got = new Set(), all = everyQ().filter(q => S.miss[q.key] && !got.has(q.key) && got.add(q.key)).map(shown), row = q => `<p>${phrase(q, q.z, true)}${q.kind === 'x' ? zy(q.z) : ''}</p>`, part = (h, l) => l.length ? `<h3>${h}</h3>${l.map(row).join('')}` : '';
   $('#wlist').innerHTML = part('今天要訂正', all.filter(q => S.miss[q.key].d <= t)) + part('之後再考一次', all.filter(q => S.miss[q.key].d > t)); $('#fixnow').hidden = !dueQ().length; $('#words').showModal();
 });
 $('#words').addEventListener('click', e => { if (e.target.id === 'words' || e.target.closest('.close')) $('#words').close(); });
