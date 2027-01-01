@@ -7,13 +7,13 @@ const scene = body => `<svg class="bg" viewBox="0 0 390 480" preserveAspectRatio
 
 /* ---------- 1 像素 ---------- */
 const PIX = {
-  m1: ["........", ".......K", "......KG", "....KKGG", "...KGGGG", "..KGHGGG", "..KHGGGG", ".KGGGWWG", ".KGGGWKG", "KGGGGWKG", "KGGPGGGG", "KGGGGGKK", "KGGGGKWK", "KGGGGGKK", ".KGGGGGG", "..KKKKKK"],
-  m2: ["..K.....", ".KGK....", ".KGGKKKK", ".KGGGGGG", "KGGGGGGG", "KGGWWWGG", "KGGWKWGG", "KGGWWWGG", "KGPGGGGG", "KGGGKWKW", "KGGGKKKK", ".KGGGGGG", ".KGGHHHH", ".KGGHHHH", ".KGKKGGG", "..K..KKK"],
-  m3: ["...Y...Y", "...YY.YY", "...YYYYY", "..KKKKKK", ".KGGGGGG", "KGGGGGGG", "KGKKGGGG", "KGWWKGGG", "KGWKWGGG", "KGGWWGGG", "KGPGGGKK", "KGGGKWWW", "KGGGKKKK", ".KGGGGGG", ".KGKKKGG", "..K...KK"],
+  m1: ["........", "....KKKK", "...KGGGG", "..KGGGGG", "..KHHHHH", "..KSSSSS", "..KKKKKK", "..KKWKKK", "..KKKKKK", "..KSSSSS", "...KSSKK", "..KWWWWW", ".SKKKKKK", ".SKWWWWW", "...KVVKK", "...KKKK."],
+  m2: ["...KKKKK", "...KGGGG", "...KGGGG", "...KHHHH", ".KKKKKKK", "..KSSSSS", "..KKKSSS", "..KSWKSS", "..KSSSSP", "..KKKKKK", "...KSSWW", "..KGGGGR", ".KGGGGRR", ".KGGGGGG", "..KKKKKK", "...KKK.."],
+  m3: [".....KKK", "...KKGGG", "..KGGGGG", ".KGGKKKK", ".KGKSSSS", ".KGKKKSS", ".KGKSWKS", ".KGKSSSS", ".KGRRRRR", ".KGRRWRR", "..KGRRRR", ".KGGGRRG", ".KGGGGGG", ".KGGHHHH", "..KKKKKK", "...KKK.."],
   hero: ["................", ".....RRRRRR.....", "....RRRRRRRR....", "...RRWRRRRRRRR..", "...KSSSSSSSK....", "...KSKSSKSSK....", "...KSKSSKSSK....", "...KSPSSSPSK....", "....KSSWSSK.....", "...KTTTTTTTK....", "..KTTTTTTTTTSS..", "..KTTYYYTTTTSS..", "...KTTTTTTTK....", "...KVVVVVVVK....", "...KVVKKKVVK....", "...KKK...KKK...."]
 };
 const PCOL = { K: '#1d1a33', W: '#fff', P: '#ff8fa8', Y: '#ffd23e', B: '#6a4ad1', S: '#ffd2a6', R: '#e5484d', N: '#8a5a33', C: '#6ff0ff', T: '#2fb67c', V: '#3a5bd0' };
-function sprite(key, main = '#46c46a', light = '#a4f0a0') {
+function sprite(key, main = '#3b7d4f', light = '#67b57d') {
   const rows = PIX[key], c = document.createElement('canvas'); c.width = c.height = 16;
   const x = c.getContext('2d');
   rows.forEach((r, j) => {

@@ -36,10 +36,24 @@ function miscount(st, c, GAP) { // 差一筆：是連筆，還是真的漏寫、
   if (d === 1) return least(st.length, i => dist(norm(less(st, i)), B)) < joinBest(st, B, 1) - GAP ? '多一筆' : '';
   return '';
 }
-function judge(strokes, c, LIM = .165, EDGE = .014, GAP = .003) { // c = CHARS[字]
-  const st = strokes.filter(s => s.length), d = st.length - c.m.length; if (!st.length || d < -3 || d > 2 || st.length * 2 < c.m.length) return { ok: false, s: 1 };
-  const s = score(st, c.m); if (s >= LIM) return { ok: false, s };
-  for (const [w, m] of c.near || []) if (score(st, m) < s - EDGE) return { ok: false, s, like: w };
-  const why = miscount(st, c, GAP); return { ok: !why, s, why };
+// 第二種看法：不管分幾筆，整個字當成一團點來比（位置＋走向），很連、很草的字靠這個過
+function cloud(st) {
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, L = 0; for (const s of st) s.forEach((p, i) => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); if (i) L += Math.hypot(p[0] - s[i - 1][0], p[1] - s[i - 1][1]); });
+  const w = x1 - x0, h = y1 - y0, m = Math.max(w, h) || 1, sx = Math.max(w, m * .35), sy = Math.max(h, m * .35), out = [];
+  for (const s of st) { let l = 0; for (let i = 1; i < s.length; i++) l += Math.hypot(s[i][0] - s[i - 1][0], s[i][1] - s[i - 1][1]); const n = Math.max(3, Math.round(l / (L || 1) * 90)), e = even(s, n); e.forEach((p, i) => { const a = e[Math.max(0, i - 1)], b = e[Math.min(n - 1, i + 1)], t = Math.atan2(b[1] - a[1], b[0] - a[0]); out.push([(p[0] - (x0 + x1) / 2) / sx + .5, (p[1] - (y0 + y1) / 2) / sy + .5, Math.cos(2 * t), Math.sin(2 * t)]); }); }
+  return out;
 }
-if (typeof module !== 'undefined') module.exports = { even, norm, dist, score, judge, NP };
+function cdist(A, B) { // 兩邊互找最近的點，取平均；走向不同要加分
+  const one = (P, Q) => { let s = 0; for (const p of P) { let m = 9; for (const q of Q) { const d = Math.hypot(p[0] - q[0], p[1] - q[1]) + .045 * (1 - p[2] * q[2] - p[3] * q[3]); if (d < m) m = d; } s += Math.min(m, .25); } return s / P.length; };
+  return Math.max(one(A, B), one(B, A) );
+}
+function judge(strokes, c, LIM = .185, EDGE = .02, GAP = .01, CL = .09, CE = .006) { // c = CHARS[字]
+  const st = strokes.filter(s => s.length); if (!st.length) return { ok: false, s: 1 };
+  const d = st.length - c.m.length, s = d >= -3 && d <= 2 ? score(st, c.m) : 1;
+  const like = s < LIM && (c.near || []).find(([, m]) => score(st, m) < s - EDGE), why = s < LIM && !like ? miscount(st, c, GAP) : '';
+  if (s < LIM && !like && !why) return { ok: true, s };
+  if (why || d > 3) return { ok: false, s, why };
+  const P = cloud(st), v = cdist(P, cloud(c.m)); if (v < CL && !(c.near || []).some(([, m]) => cdist(P, cloud(m)) < v - CE)) return { ok: true, s, v };
+  return { ok: false, s, v, like: like && like[0] };
+}
+if (typeof module !== 'undefined') module.exports = { even, norm, dist, score, judge, NP, cloud, cdist };
