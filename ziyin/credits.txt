@@ -1,0 +1,4 @@
+字音字形小遊戲使用的公開資料
+題目：97、114 年全國語文競賽國小組字音字形試題
+筆畫資料：hanzi-writer-data（取自 Make Me a Hanzi，Arphic Public License）
+字型：芫荽 Iansui、Cubic 11、昭源環方 Chiron GoRound TC、Noto Sans TC（SIL Open Font License）
