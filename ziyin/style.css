@@ -100,3 +100,9 @@ dialog{border:0;padding:0;border-radius:22px;width:min(92vw,640px);background:#f
 @media (orientation:portrait) and (min-height:701px){.cpu{--ps:min(calc(100vw - 24px),calc(85dvh - 320px),560px)}.cpu .bot .padwrap{display:grid;grid-template:var(--ps) 54px/var(--ps);justify-content:center;gap:9px}.cpu .bot .pad{width:var(--ps);height:var(--ps)}.cpu .bot .send{width:100%;height:54px;font-size:24px}}
 @media (orientation:portrait) and (max-height:700px){.game:not(.g-sumo){--ps:min(calc(100vw - 20px),46dvh)}.game:not(.g-sumo) .big .send{height:48px}}
 @media (orientation:landscape) and (min-width:640px) and (min-height:521px){.game:not(.g-sumo) .tray.big{width:min(50%,720px);grid-template-rows:minmax(0,1fr);align-content:center}.game:not(.g-sumo) .big .padwrap{--ps:min(calc(50vw - 40px),calc(100dvh - 170px),640px);display:grid;grid-template-columns:var(--ps);justify-content:center;align-content:center;gap:12px;max-height:none;height:100%}.game:not(.g-sumo) .big .pad{width:var(--ps);height:var(--ps)}.game:not(.g-sumo) .big .send{width:100%;height:60px;font-size:26px}}
+
+/* 開始前選幾題 */
+.ns{display:flex;flex-wrap:wrap;gap:8px;width:100%;margin-top:4px}.ns button{flex:1 1 auto;min-width:max-content;min-height:46px;padding:0 9px;border-radius:min(12px,var(--kr,12px));background:#fff;color:#1b2a3a;font-family:inherit;font-size:18px;font-weight:700;white-space:nowrap;box-shadow:inset 0 0 0 2px rgba(27,42,58,.3);transition:background .15s}.ns button:last-child{flex-basis:100%}
+.ns button[aria-pressed=true]{background:#1b2a3a;color:#fff;box-shadow:0 0 0 3px #ffd23e}.g-monster .ns button{font-weight:400;border-radius:0}.g-sumo .ns button{font-size:17px;padding:0 7px}
+.still,.still .over,.still .card{animation:none}
+@media (max-height:480px){.ns button,.ns button:last-child{flex:1 1 auto;min-height:44px}}
