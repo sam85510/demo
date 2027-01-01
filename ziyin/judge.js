@@ -19,25 +19,27 @@ function dist(A, B) { // 兩組筆畫的平均距離，越小越像
   return (sum + .35 * Math.abs(A.length - B.length)) / Math.max(A.length, B.length);
 }
 const joined = (m, i) => [...m.slice(0, i), [...m[i], ...m[i + 1]], ...m.slice(i + 2)];
-function score(st, ref) { // 筆數差一筆時，試試看是不是兩筆連著寫
+// 筆數不一樣時，把相鄰兩筆接起來比（最多接 3 次）：小朋友常常兩三筆連著寫
+function joinBest(m, other, k) { let best = 9; while (k-- > 0 && m.length > 1) { let t = 9, at = 0; for (let i = 0; i < m.length - 1; i++) { const d = dist(norm(joined(m, i)), other); if (d < t) { t = d; at = i; } } m = joined(m, at); best = t; } return best; }
+function score(st, ref) {
   const A = norm(st), B = norm(ref), d = A.length - B.length; let best = dist(A, B);
-  if (d === -1) for (let i = 0; i < ref.length - 1; i++) best = Math.min(best, dist(A, norm(joined(ref, i))) + .012);
-  if (d === 1) for (let i = 0; i < st.length - 1; i++) best = Math.min(best, dist(norm(joined(st, i)), B) + .012);
+  if (d < 0 && d >= -3) best = Math.min(best, joinBest(ref, A, -d) - .01 * d); // 每接一次加一點點
+  if (d > 0 && d <= 2) best = Math.min(best, joinBest(st, B, d) + .01 * d);
   return best;
 }
 const less = (m, i) => m.filter((_, j) => j !== i);
 const least = (n, f) => { let b = 9; for (let i = 0; i < n; i++) b = Math.min(b, f(i)); return b; };
-function miscount(st, c) { // 差一筆：是連筆，還是真的漏寫、多寫？c.n＝教育部的筆畫數（跟筆畫資料不同時才有）
+function miscount(st, c, GAP) { // 差一筆：是連筆，還是真的漏寫、多寫？c.n＝教育部的筆畫數（跟筆畫資料不同時才有）
   const d = st.length - c.m.length, std = c.n || c.m.length; if (!d || st.length === std) return '';
   const A = norm(st), B = norm(c.m);
-  if (d === -1) return least(c.m.length, i => dist(A, norm(less(c.m, i)))) < least(c.m.length - 1, i => dist(A, norm(joined(c.m, i)))) ? '少一筆' : '';
-  if (d === 1) return least(st.length, i => dist(norm(less(st, i)), B)) < least(st.length - 1, i => dist(norm(joined(st, i)), B)) ? '多一筆' : '';
+  if (d === -1) return least(c.m.length, i => dist(A, norm(less(c.m, i)))) < joinBest(c.m, A, 1) - GAP ? '少一筆' : '';
+  if (d === 1) return least(st.length, i => dist(norm(less(st, i)), B)) < joinBest(st, B, 1) - GAP ? '多一筆' : '';
   return '';
 }
-function judge(strokes, c, LIM = .115, EDGE = .008) { // c = CHARS[字]
-  const st = strokes.filter(s => s.length); if (!st.length || Math.abs(st.length - c.m.length) > 2) return { ok: false, s: 1 };
+function judge(strokes, c, LIM = .165, EDGE = .014, GAP = .003) { // c = CHARS[字]
+  const st = strokes.filter(s => s.length), d = st.length - c.m.length; if (!st.length || d < -3 || d > 2 || st.length * 2 < c.m.length) return { ok: false, s: 1 };
   const s = score(st, c.m); if (s >= LIM) return { ok: false, s };
   for (const [w, m] of c.near || []) if (score(st, m) < s - EDGE) return { ok: false, s, like: w };
-  const why = miscount(st, c); return { ok: !why, s, why };
+  const why = miscount(st, c, GAP); return { ok: !why, s, why };
 }
 if (typeof module !== 'undefined') module.exports = { even, norm, dist, score, judge, NP };
