@@ -12,6 +12,8 @@ const day = (n = 0) => { const d = new Date(); d.setDate(d.getDate() + n); retur
 const streak = () => { let n = 0, i = day() in S.stamp ? 0 : -1; while (day(i) in S.stamp) { n++; i--; } return n; };
 
 /* ---------- 出題：寫錯的先回來，其他挑最少出現的 ---------- */
+const LEVELS = { 97: ['國小・簡單', '常見的詞，像「友誼」'], 114: ['國小・挑戰', '難一點，像「綽綽有餘」'], j114: ['國中', '國中組比賽題，像「哈雷彗星」'] };
+if (!BANK[S.lv]) S.lv = '97';
 const item = (lv, kind, [p, i, z]) => ({ p, i, z, kind, ch: p[i], key: kind + p + i, lv });
 const bank = (lv, kind) => BANK[lv][kind].map(t => item(lv, kind, t));
 const shown = q => { const m = S.miss[q.key]; return m && m.w ? { ...q, p: m.w[0], i: m.w[1] } : q; }; // 錯字本裡：寫錯時的那個詞
@@ -260,7 +262,7 @@ function thumb(id) {
 }
 function home() {
   if (stopNow) stopNow(); $('#host').replaceChildren(); document.body.classList.remove('playing'); document.body.dataset.g = ''; if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-  document.querySelectorAll('#lv button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lv === S.lv)); $('#snd').innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="${S.snd ? 'M16 9q2.500 3 0 6M18.500 6.500q5 5.500 0 11' : 'M17 9.500l5 5M22 9.500l-5 5'}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`; $('#snd').setAttribute('aria-pressed', !!S.snd);
+  $('#now').innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/><circle cx="16" cy="7" r="2.700" fill="none" stroke="currentColor" stroke-width="2.400"/><circle cx="8" cy="17" r="2.700" fill="none" stroke="currentColor" stroke-width="2.400"/></svg><span>設定</span><strong>難度：${LEVELS[S.lv][0]}</strong><em>換</em>`; $('#snd').innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="${S.snd ? 'M16 9q2.500 3 0 6M18.500 6.500q5 5.500 0 11' : 'M17 9.500l5 5M22 9.500l-5 5'}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`; $('#snd').setAttribute('aria-pressed', !!S.snd);
   checkDay(); const mon = -((new Date().getDay() + 6) % 7), d = S.done[day()] || {}, due = dueQ().length, all = Object.keys(S.miss).length, s = streak(), sum = Object.keys(S.stamp).length, full = day() in S.stamp;
   $('#week').innerHTML = [...'一二三四五六日'].map((w, i) => { const t = day(mon + i); return `<span class="${t === day() ? 'now' : ''}"><i>${t in S.stamp ? sticker(S.stamp[t]) : ''}</i>${w}</span>`; }).join('');
   $('#sum').textContent = full ? `今天蓋章了，連續 ${s} 天` : s ? `連續 ${s} 天，今天也來蓋章` : sum ? `一共 ${sum} 個章` : '做完三件事，蓋一個章';
@@ -268,7 +270,11 @@ function home() {
   $('#again').hidden = !all;
 }
 $('#pick').append(...[['y', '寫注音', ['monster', 'race']], ['x', '寫國字', ['market', 'sumo']]].map(([k, t, ids]) => { const s = el('grp', `<h2>${t}</h2>`); s.append(...ids.map(id => { const b = el('pc pc-' + id, '', 'button'); b.type = 'button'; b.append(thumb(id), el('pt', `<strong>${GAMES[id].name}</strong><span>${GAMES[id].line}</span>`)); b.addEventListener('click', () => play(id)); return b; })); return s; }));
-$('#lv').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { S.lv = b.dataset.lv; save(); home(); } });
+const drawLv = () => { $('#lv').innerHTML = Object.entries(LEVELS).map(([k, [name, line]]) => `<button type="button" role="radio" data-lv="${k}" aria-checked="${k === S.lv}"><strong>${name}</strong><span>${line}</span></button>`).join(''); };
+const openSet = () => { drawLv(); $('#set').showModal(); $('#lv [aria-checked=true]').focus(); };
+$('#now').addEventListener('click', openSet);
+$('#lv').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; S.lv = b.dataset.lv; save(); home(); $('#lv').querySelectorAll('button').forEach(x => x.setAttribute('aria-checked', x === b)); });
+$('#set').addEventListener('click', e => { if (e.target.id === 'set' || e.target.closest('.ok')) $('#set').close(); });
 $('#snd').addEventListener('click', () => { S.snd = S.snd ? 0 : 1; save(); home(); sfx.good(); });
 $('#again').addEventListener('click', () => {
   const t = day(), got = new Set(), all = everyQ().filter(q => S.miss[q.key] && !got.has(q.key) && got.add(q.key)).map(shown), row = q => `<p>${phrase(q, q.z, true)}${q.kind === 'x' ? zy(q.z) : ''}</p>`, part = (h, l) => l.length ? `<h3>${h}</h3>${l.map(row).join('')}` : '';

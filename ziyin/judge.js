@@ -47,13 +47,13 @@ function cdist(A, B) { // 兩邊互找最近的點，取平均；走向不同要
   const one = (P, Q) => { let s = 0; for (const p of P) { let m = 9; for (const q of Q) { const d = Math.hypot(p[0] - q[0], p[1] - q[1]) + .045 * (1 - p[2] * q[2] - p[3] * q[3]); if (d < m) m = d; } s += Math.min(m, .25); } return s / P.length; };
   return Math.max(one(A, B), one(B, A) );
 }
-function judge(strokes, c, LIM = .185, EDGE = .02, GAP = .01, CL = .09, CE = .006) { // c = CHARS[字]
+function judge(strokes, c, LIM = .17, EDGE = .014, GAP = .003, CL = .08, CE = .012, FEW = -2) { // c = CHARS[字]
   const st = strokes.filter(s => s.length); if (!st.length) return { ok: false, s: 1 };
   const d = st.length - c.m.length, s = d >= -3 && d <= 2 ? score(st, c.m) : 1;
   const like = s < LIM && (c.near || []).find(([, m]) => score(st, m) < s - EDGE), why = s < LIM && !like ? miscount(st, c, GAP) : '';
   if (s < LIM && !like && !why) return { ok: true, s };
-  if (why || d > 3) return { ok: false, s, why };
+  if (why || like || d > FEW) return { ok: false, s, why, like: like && like[0] }; // 已經看出漏一筆、像別字，就不再給第二次機會；整團比只留給連很多筆的字
   const P = cloud(st), v = cdist(P, cloud(c.m)); if (v < CL && !(c.near || []).some(([, m]) => cdist(P, cloud(m)) < v - CE)) return { ok: true, s, v };
-  return { ok: false, s, v, like: like && like[0] };
+  return { ok: false, s, v };
 }
 if (typeof module !== 'undefined') module.exports = { even, norm, dist, score, judge, NP, cloud, cdist };

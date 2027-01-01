@@ -2,23 +2,24 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>字音字形小遊戲</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="國小字音字形練習遊戲：看國字打注音、看注音寫國字。題目來自全國語文競賽考古題，手機打開就能玩。">
+<meta name="description" content="國小、國中字音字形練習遊戲：看國字打注音、看注音寫國字。題目來自全國語文競賽考古題，手機打開就能玩。">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1d6fb8">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="字音字形">
-<meta property="og:type" content="website"><meta property="og:title" content="字音字形小遊戲"><meta property="og:description" content="看國字打注音，看注音寫國字"><meta property="og:image" content="https://sam85510.github.io/demo/ziyin/og.jpg?v=5">
-<link rel="icon" href="icon.png?v=5"><link rel="apple-touch-icon" href="icon.png?v=5">
+<meta property="og:type" content="website"><meta property="og:title" content="字音字形小遊戲"><meta property="og:description" content="看國字打注音，看注音寫國字"><meta property="og:image" content="https://sam85510.github.io/demo/ziyin/og.jpg?v=6">
+<link rel="icon" href="icon.png?v=6"><link rel="apple-touch-icon" href="icon.png?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&family=Iansui&family=Noto+Sans+TC:wght@900&display=swap">
-<link rel="stylesheet" href="play.css?v=5"><link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="play.css?v=6"><link rel="stylesheet" href="style.css?v=6">
 </head><body>
 <main id="home">
   <header><h1>字音字形小遊戲</h1><button type="button" id="again" hidden>錯字本</button><button type="button" id="snd" aria-label="聲音"></button></header>
   <section id="today"><div class="tl"><h2>今天的練習</h2><p id="sum"></p></div><div id="week"></div><div id="todo"></div></section>
-  <div id="lv" role="group" aria-label="難度"><button type="button" data-lv="97">簡單</button><button type="button" data-lv="114">挑戰</button></div>
+  <button type="button" id="now" aria-haspopup="dialog"></button>
   <section id="pick"></section>
 </main>
 <div id="host"></div>
+<dialog id="set" aria-labelledby="seth"><div class="wbox"><h2 id="seth">設定</h2><div id="lv" role="radiogroup" aria-label="題目難度"></div><div class="wb"><button type="button" class="ok">好了</button></div></div></dialog>
 <dialog id="words"><div class="wbox"><h2>錯字本</h2><div id="wlist"></div><div class="wb"><button type="button" id="fixnow">開始訂正</button><button type="button" class="close">關閉</button></div></div></dialog>
-<script src="data.js?v=5"></script><script src="judge.js?v=5"></script><script src="art.js?v=5"></script><script src="music.js?v=5"></script><script src="game.js?v=5"></script>
+<script src="data.js?v=6"></script><script src="judge.js?v=6"></script><script src="art.js?v=6"></script><script src="music.js?v=6"></script><script src="game.js?v=6"></script>
 </body></html>
