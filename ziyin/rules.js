@@ -1,7 +1,7 @@
 // 紀錄、出題、每日練習：只有規則、沒有畫面，測試/性質檢查.cjs 直接拿這支來驗
 /* ---------- 紀錄（只存在這支手機裡） ---------- */
 // miss[題]＝{ n: 已經寫對幾天, d: 哪天要訂正, t: 哪天寫錯, w: [寫錯時的詞, 第幾個字] }；done[日期]＝{ y, x }；stamp[日期]＝第幾種章；log[日期]＝[一次就對, 做了幾題]
-const LEVELS = { 1: ['低年級', '小一、小二的字，像「朋友」'], 97: ['國小・簡單', '常見的詞，像「友誼」'], 114: ['國小・挑戰', '難一點，像「綽綽有餘」'], j114: ['國中', '國中組比賽題，像「哈雷彗星」'] };
+const LEVELS = { 1: ['低年級', '小一、小二的字，像「朋友」'], 97: ['國小・簡單', '常見的詞，像「友誼」'], 114: ['國小・挑戰', '最近 5 年比賽題，像「綽綽有餘」'], j114: ['國中', '國中組比賽題，像「哈雷彗星」'] };
 const FRESH = { lv: '97', miss: {}, seen: {}, race: {}, done: {}, stamp: {}, snd: 1, bgm: 1, frog: 1, qn: {}, best: {}, at: {}, tick: 0, log: {}, won: 0, slow: 0, left: 0 }, S = {};
 const plain = v => v && typeof v === 'object' && !Array.isArray(v);
 const date = s => /^\d{4}-\d\d-\d\d$/.test(s), day = (n = 0) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -23,15 +23,18 @@ try { load(localStorage.getItem('ziyin')); } catch (_) { load(); }
 const shown = q => { const m = S.miss[q.key]; return m && m.w ? { ...q, p: m.w[0], i: m.w[1] } : q; }; // 錯字本裡：寫錯時的那個詞
 function form(q) { // 這次用哪個詞考：還沒訂正＝寫錯的那個詞；其他每出一次就換一個詞（低年級不換）
   const m = S.miss[q.key]; if (m && !m.n) return shown(q);
-  const alt = q.lv === '1' ? [] : (ALT[q.ch + q.z] || '').split(' ').filter(Boolean).map(p => [p, p.indexOf(q.ch)]), all = [[q.p, q.i], ...alt], old = m && m.w ? m.w[0] : ''; let k = (S.seen[q.key] || 0) % all.length; if (all[k][0] === old) k = (k + 1) % all.length;
+  const alt = q.lv === '1' ? [] : (ALT[q.ch + q.z] || '').split(' ').filter(p => p && p !== q.p).map(p => [p, p.indexOf(q.ch)]), all = [[q.p, q.i], ...alt], old = m && m.w ? m.w[0] : ''; let k = (S.seen[q.key] || 0) % all.length; if (all[k][0] === old) k = (k + 1) % all.length;
   return { ...q, p: all[k][0], i: all[k][1] };
 }
 const saw = q => { S.seen[q.key] = (S.seen[q.key] || 0) + 1; S.at[q.key] = ++S.tick; };
+const clash = (a, b) => a.ch === b.ch || a.p === b.p || a.kind === 'x' && (b.p.includes(a.ch) || a.p.includes(b.ch)); // 兩題不能放同一局：考同一個字、同一個詞，或一題的詞裡看得到另一題的答案
 function pick(kind, n, skip = new Set()) { // 平均出：出過最少次的先出；寫錯過的每 5 題最多夾 1 題，而且離上次至少隔 20 題。skip＝剛出過的
   const all = bank(S.lv, kind).filter(q => !skip.has(q.key)), ago = q => S.tick - (S.at[q.key] ?? -999);
-  const old = all.filter(q => S.miss[q.key] && ago(q) >= 20).sort((a, b) => ago(b) - ago(a)).slice(0, Math.max(1, n / 5 | 0)), got = new Set(old.map(q => q.key));
-  const rest = all.filter(q => !got.has(q.key)).map(q => [(S.seen[q.key] || 0) + Math.random() * .9 + (ago(q) < 20 ? 50 : 0), q]).sort((a, b) => a[0] - b[0]).slice(0, n - old.length).map(x => x[1]);
-  const gap = Math.ceil(n / (old.length || 1)), out = shuffle(rest); old.forEach((q, i) => out.splice(Math.min(out.length, i * gap + 1 + (Math.random() * (gap - 1) | 0)), 0, q)); return out.slice(0, n).map(form);
+  const got = [], take = (L, max) => { const wait = []; for (const q of L) { if (got.length >= max) break; const f = form(q); got.some(g => clash(f, g)) ? wait.push(f) : got.push(f); } return wait; };
+  take(all.filter(q => S.miss[q.key] && ago(q) >= 20).sort((a, b) => ago(b) - ago(a)), Math.max(1, n / 5 | 0)); const old = got.slice(), has = new Set(old.map(q => q.key));
+  const wait = take(all.filter(q => !has.has(q.key)).map(q => [(S.seen[q.key] || 0) + Math.random() * .9 + (ago(q) < 20 ? 50 : 0), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]), n); // 會互相露答案的先跳過，題數不夠才補回來
+  const rest = got.concat(wait.slice(0, n - got.length)).slice(old.length);
+  const gap = Math.ceil(n / (old.length || 1)), out = shuffle(rest); old.forEach((q, i) => out.splice(Math.min(out.length, i * gap + 1 + (Math.random() * (gap - 1) | 0)), 0, q)); return out.slice(0, n);
 }
 function mark(q, ok, fixing) { // 寫錯進錯字本；要隔天再寫對一次才算過關
   const t = day(), m = S.miss[q.key], g = S.log[t] ??= [0, 0]; saw(q); g[1]++; if (ok) g[0]++;
